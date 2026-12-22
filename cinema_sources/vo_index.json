@@ -1,0 +1,682 @@
+{
+"i_sky_de": {
+"dur": 8.252,
+"who": "M",
+"text": "Heute Abend, dort wo Fußball, Leidenschaft und große Träume aufeinandertreffen, beginnt heute eine ganz besondere Meisterschaft."
+},
+"i_sky_en": {
+"dur": 7.733,
+"who": "M",
+"text": "Tonight, where football, passion and ambition come together, a very special championship is about to begin."
+},
+"i_arrive_de": {
+"dur": 7.995,
+"who": "A",
+"text": "Heute wird nicht auf dem Fußballplatz gekämpft. Heute geht es um Millionen, legendäre Sammlerstücke – und natürlich um die Ehre!"
+},
+"i_arrive_en": {
+"dur": 6.696,
+"who": "A",
+"text": "Tonight, the competition moves away from the football pitch. Millions, legendary collectibles and club pride are on the line!"
+},
+"i_welcome_de": {
+"dur": 6.479,
+"who": "M",
+"text": "Meine Damen und Herren, herzlich willkommen zur großen Auktionsmeisterschaft von Christmas United!"
+},
+"i_welcome_en": {
+"dur": 5.674,
+"who": "M",
+"text": "Ladies and gentlemen, welcome to the great Christmas United Auction Championship!"
+},
+"i_budget_1m_de": {
+"dur": 9.97,
+"who": "A",
+"text": "Jedes Team startet mit einer Million Euro. Aber keine Sorge, es ist nur Spielgeld. Sonst hätten wir wahrscheinlich ein paar Probleme mit dem Vereinsbudget!"
+},
+"i_budget_1m_en": {
+"dur": 8.114,
+"who": "A",
+"text": "Every team starts with one million euros. Don't worry, it's only virtual money. Otherwise, the club might have a few problems with its budget!"
+},
+"i_budget_x_de": {
+"dur": 11.137,
+"who": "A",
+"text": "Jedes Team startet mit dem Budget, das ihr hier auf der Leinwand seht. Keine Sorge, es ist nur Spielgeld. Sonst hätten wir wahrscheinlich ein paar Probleme mit dem Vereinsbudget!"
+},
+"i_budget_x_en": {
+"dur": 8.234,
+"who": "A",
+"text": "Every team starts with the budget you see on the screen. Don't worry, it's only virtual money. Otherwise, the club might have a few problems with its budget!"
+},
+"i_goal_de": {
+"dur": 4.438,
+"who": "M",
+"text": "Euer Ziel: kluge Käufe – und am Ende der höchste Gesamtgewinn."
+},
+"i_goal_en": {
+"dur": 4.781,
+"who": "M",
+"text": "Your goal: smart purchases – and the highest total profit at the end."
+},
+"i_showcase_de": {
+"dur": 9.647,
+"who": "A",
+"text": "Historische Antiquitäten, seltene Sammlerstücke und legendäre Fußball-Erinnerungsstücke. Doch nicht alles, was wertvoll aussieht, ist auch wirklich wertvoll."
+},
+"i_showcase_en": {
+"dur": 7.512,
+"who": "A",
+"text": "Historical antiques, rare collectibles and legendary football memorabilia. But not everything that looks valuable is actually worth the money."
+},
+"i_s_item_de": {
+"dur": 6.803,
+"who": "M",
+"text": "Erste Probe: das geschlossene Gebot. Eine goldene Taschenuhr – Schätzwert achtzigtausend Euro."
+},
+"i_s_item_en": {
+"dur": 7.284,
+"who": "M",
+"text": "First rehearsal: the sealed bid. A golden pocket watch – estimated at eighty thousand euros."
+},
+"i_s_rule_de": {
+"dur": 7.345,
+"who": "A",
+"text": "Beim geschlossenen Gebot entscheidet jedes Team geheim, wie viel es bieten möchte. Gebt euer Gebot diskret bei uns ab."
+},
+"i_s_rule_en": {
+"dur": 6.101,
+"who": "A",
+"text": "In a sealed auction, each team secretly decides how much to bid. Submit your offer privately to one of the hosts."
+},
+"i_s_screen_de": {
+"dur": 8.257,
+"who": "M",
+"text": "Auf der großen Leinwand seht ihr nur, welche Teams bereits geboten haben. Die Beträge bleiben geheim, bis alle bereit sind."
+},
+"i_s_screen_en": {
+"dur": 7.491,
+"who": "M",
+"text": "The big screen only shows which teams have submitted. All amounts remain confidential until everyone is ready."
+},
+"i_s_reveal_rule_de": {
+"dur": 5.354,
+"who": "A",
+"text": "Erst dann werden alle Gebote aufgedeckt. Das höchste gültige Gebot gewinnt!"
+},
+"i_s_reveal_rule_en": {
+"dur": 3.36,
+"who": "A",
+"text": "Only then are the bids revealed. The highest valid bid wins!"
+},
+"i_s_reveal_de": {
+"dur": 5.332,
+"who": "M",
+"text": "Alle Gebote aufdecken! … Hundertfünfundvierzigtausend Euro – verkauft!"
+},
+"i_s_reveal_en": {
+"dur": 6.074,
+"who": "M",
+"text": "Reveal all bids! … One hundred and forty-five thousand euros – sold!"
+},
+"i_s_value_de": {
+"dur": 6.067,
+"who": "A",
+"text": "Erst danach wird der tatsächliche Wert enthüllt: hundertneunzigtausend Euro – fünfundvierzigtausend Euro Gewinn!"
+},
+"i_s_value_en": {
+"dur": 6.868,
+"who": "A",
+"text": "Only afterwards is the actual value revealed: one hundred and ninety thousand euros – a profit of forty-five thousand!"
+},
+"i_l_item_de": {
+"dur": 7.19,
+"who": "M",
+"text": "Zweite Probe: die offene Live-Auktion! Ein Vintage-Trikot – Schätzwert hundertzwanzigtausend Euro."
+},
+"i_l_item_en": {
+"dur": 8.534,
+"who": "M",
+"text": "Second rehearsal: the open live auction! A vintage football shirt – estimated at one hundred and twenty thousand euros."
+},
+"i_l_rule_de": {
+"dur": 3.996,
+"who": "A",
+"text": "Hier bietet ihr offen: Kelle hoch – und Max ruft euer Gebot aus."
+},
+"i_l_rule_en": {
+"dur": 3.392,
+"who": "A",
+"text": "Here you bid openly: paddle up – and Max calls out your bid."
+},
+"i_l_b1_de": {
+"dur": 7.012,
+"who": "M",
+"text": "Hundertzwanzigtausend! … Hundertdreißigtausend Euro! Höre ich hundertfünfzig?"
+},
+"i_l_b1_en": {
+"dur": 8.076,
+"who": "M",
+"text": "One hundred and twenty thousand! … One hundred and thirty thousand euros! Do I hear one hundred and fifty?"
+},
+"i_l_timer_de": {
+"dur": 4.545,
+"who": "A",
+"text": "Jedes gültige neue Gebot verlängert die verbleibende Zeit um fünf Sekunden."
+},
+"i_l_timer_en": {
+"dur": 3.745,
+"who": "A",
+"text": "Every valid new bid adds five seconds to the remaining auction time."
+},
+"i_l_b2_de": {
+"dur": 7.798,
+"who": "M",
+"text": "Hundertachtzig! … Zweihundertvierzigtausend! Zum Ersten … zum Zweiten … verkauft!"
+},
+"i_l_b2_en": {
+"dur": 8.146,
+"who": "M",
+"text": "One hundred and eighty! … Two hundred and forty thousand! Going once … going twice … sold!"
+},
+"i_l_loss_de": {
+"dur": 7.226,
+"who": "A",
+"text": "Der wahre Wert: zweihundertzehntausend Euro. Ein starkes Gebot – finanziell allerdings ein kleines Eigentor!"
+},
+"i_l_loss_en": {
+"dur": 7.178,
+"who": "A",
+"text": "The actual value: two hundred and ten thousand euros. A strong bid – financially, though, a bit of an own goal!"
+},
+"i_l_var_de": {
+"dur": 4.148,
+"who": "M",
+"text": "Der VAR hat entschieden. Das Geld bleibt weg!"
+},
+"i_l_var_en": {
+"dur": 4.539,
+"who": "M",
+"text": "The VAR has checked it. The money is still gone!"
+},
+"i_strategy_de": {
+"dur": 13.782,
+"who": "A",
+"text": "Nicht jedes Los bringt euch Gewinn. Manche Gegenstände sind echte Schätze, andere können ein finanzielles Eigentor sein. Bietet also mit Köpfchen – aber wer weiß, vielleicht wartet hinter dem nächsten Los der größte Gewinn des Abends!"
+},
+"i_strategy_en": {
+"dur": 10.689,
+"who": "A",
+"text": "Not every lot will make you a profit. Some items are genuine treasures, while others could become a financial own goal. Bid carefully – but who knows, the next lot might bring the biggest profit of the evening!"
+},
+"i_mode_sealed_de": {
+"dur": 4.129,
+"who": "M",
+"text": "Heute Abend wird jedes Los mit geschlossenen Geboten versteigert."
+},
+"i_mode_sealed_en": {
+"dur": 3.437,
+"who": "M",
+"text": "Tonight, every lot is sold by sealed bid."
+},
+"i_mode_live_de": {
+"dur": 3.673,
+"who": "M",
+"text": "Heute Abend wird jedes Los offen und live versteigert."
+},
+"i_mode_live_en": {
+"dur": 3.702,
+"who": "M",
+"text": "Tonight, every lot is sold in an open live auction."
+},
+"i_mode_hybrid_de": {
+"dur": 5.189,
+"who": "M",
+"text": "Heute spielen wir gemischt – vor jedem Los zeigt die Leinwand, welches Format kommt."
+},
+"i_mode_hybrid_en": {
+"dur": 5.739,
+"who": "M",
+"text": "Tonight we play hybrid – before every lot, the screen shows which format is next."
+},
+"i_montage_de": {
+"dur": 2.936,
+"who": "M",
+"text": "Los für Los, Gebot für Gebot …"
+},
+"i_montage_en": {
+"dur": 2.625,
+"who": "M",
+"text": "Lot after lot, bid after bid …"
+},
+"i_montage2_de": {
+"dur": 2.075,
+"who": "A",
+"text": "… bis zum großen Finale!"
+},
+"i_montage2_en": {
+"dur": 1.634,
+"who": "A",
+"text": "… all the way to the grand finale!"
+},
+"i_board_de": {
+"dur": 8.276,
+"who": "A",
+"text": "Nicht das Team, das am meisten Geld ausgegeben hat, gewinnt. Sondern das Team, das am Ende den höchsten Gesamtgewinn erzielt!"
+},
+"i_board_en": {
+"dur": 6.092,
+"who": "A",
+"text": "The team that spends the most does not necessarily win. The championship goes to the team with the highest total profit!"
+},
+"i_example_de": {
+"dur": 2.403,
+"who": "M",
+"text": "Aber das war nur ein Beispiel!"
+},
+"i_example_en": {
+"dur": 2.308,
+"who": "M",
+"text": "But that was only an example!"
+},
+"i_rules_known_de": {
+"dur": 2.188,
+"who": "M",
+"text": "Jetzt kennt ihr die Regeln."
+},
+"i_rules_known_en": {
+"dur": 2.091,
+"who": "M",
+"text": "Now you know the rules."
+},
+"i_final_1m_de": {
+"dur": 6.926,
+"who": "A",
+"text": "Eine Million Euro, legendäre Sammlerstücke und jede Menge Möglichkeiten, alles richtig oder komplett falsch zu machen!"
+},
+"i_final_1m_en": {
+"dur": 6.239,
+"who": "A",
+"text": "One million euros, legendary collectibles and plenty of opportunities to get everything right – or completely wrong!"
+},
+"i_final_x_de": {
+"dur": 6.901,
+"who": "A",
+"text": "Ein dickes Budget, legendäre Sammlerstücke und jede Menge Möglichkeiten, alles richtig oder komplett falsch zu machen!"
+},
+"i_final_x_en": {
+"dur": 6.058,
+"who": "A",
+"text": "A big budget, legendary collectibles and plenty of opportunities to get everything right – or completely wrong!"
+},
+"i_ready_de": {
+"dur": 4.181,
+"who": "M",
+"text": "Seid ihr bereit? Die Meisterschaft beginnt jetzt!"
+},
+"i_ready_en": {
+"dur": 4.036,
+"who": "M",
+"text": "Are you ready? The championship starts now!"
+},
+"o_whistle_de": {
+"dur": 3.645,
+"who": "M",
+"text": "Abpfiff! Die Auktion ist beendet!"
+},
+"o_whistle_en": {
+"dur": 3.821,
+"who": "M",
+"text": "Final whistle! The auction is over!"
+},
+"o_over_de": {
+"dur": 9.213,
+"who": "A",
+"text": "Die letzte Auktion ist vorbei. Die Millionen wurden verteilt, die Schätze verkauft – und manche Entscheidungen werden wohl noch lange in der Kabine diskutiert!"
+},
+"o_over_en": {
+"dur": 9.098,
+"who": "A",
+"text": "The final auction is over. Millions have changed hands, treasures have been sold – and some decisions will probably be discussed in the dressing room for a long time!"
+},
+"o_h_intro_de": {
+"dur": 2.248,
+"who": "M",
+"text": "Die Höhepunkte des Abends!"
+},
+"o_h_intro_en": {
+"dur": 2.256,
+"who": "M",
+"text": "The highlights of the evening!"
+},
+"o_h_biggest_de": {
+"dur": 2.431,
+"who": "A",
+"text": "Der teuerste Zuschlag des Abends!"
+},
+"o_h_biggest_en": {
+"dur": 1.725,
+"who": "A",
+"text": "The biggest winning bid of the night!"
+},
+"o_h_best_de": {
+"dur": 2.33,
+"who": "A",
+"text": "Das beste Geschäft des Abends!"
+},
+"o_h_best_en": {
+"dur": 1.63,
+"who": "A",
+"text": "The best deal of the night!"
+},
+"o_h_worst_de": {
+"dur": 2.135,
+"who": "A",
+"text": "Und der teuerste Fehlgriff …"
+},
+"o_h_worst_en": {
+"dur": 2.145,
+"who": "A",
+"text": "And the most expensive mistake …"
+},
+"o_h_fight_de": {
+"dur": 2.203,
+"who": "M",
+"text": "Das umkämpfteste Los!"
+},
+"o_h_fight_en": {
+"dur": 2.518,
+"who": "M",
+"text": "The most hotly contested lot!"
+},
+"o_h_finale_de": {
+"dur": 2.346,
+"who": "M",
+"text": "Und das legendäre Finale!"
+},
+"o_h_finale_en": {
+"dur": 2.257,
+"who": "M",
+"text": "And the legendary finale!"
+},
+"o_h_lastmin_de": {
+"dur": 2.695,
+"who": "A",
+"text": "Zugeschlagen in den letzten Sekunden!"
+},
+"o_h_lastmin_en": {
+"dur": 1.633,
+"who": "A",
+"text": "Won in the final seconds!"
+},
+"o_joke_cl_de": {
+"dur": 3.621,
+"who": "M",
+"text": "Finanziell Champions League, taktisch Kreisklasse!"
+},
+"o_joke_cl_en": {
+"dur": 4.181,
+"who": "M",
+"text": "Champions League spending, Sunday league financial planning!"
+},
+"o_joke_kabine_de": {
+"dur": 4.174,
+"who": "A",
+"text": "Ein Transfer, über den man noch lange in der Kabine sprechen wird!"
+},
+"o_joke_kabine_en": {
+"dur": 3.241,
+"who": "A",
+"text": "That's a transfer they'll be discussing in the dressing room for years!"
+},
+"o_joke_million_de": {
+"dur": 4.038,
+"who": "M",
+"text": "Die Million war da. Jetzt ist sie Geschichte!"
+},
+"o_joke_million_en": {
+"dur": 3.828,
+"who": "M",
+"text": "The million was there. Now it's history!"
+},
+"o_joke_owngoal_de": {
+"dur": 4.464,
+"who": "A",
+"text": "Das war kein Gebot. Das war ein finanzielles Eigentor!"
+},
+"o_joke_owngoal_en": {
+"dur": 2.861,
+"who": "A",
+"text": "That wasn't a bid. That was a financial own goal!"
+},
+"o_decision_de": {
+"dur": 5.047,
+"who": "M",
+"text": "Meine Damen und Herren, es ist Zeit für die wichtigste Entscheidung des Abends!"
+},
+"o_decision_en": {
+"dur": 4.847,
+"who": "M",
+"text": "Ladies and gentlemen, it's time for the most important decision of the evening!"
+},
+"o_who_1m_de": {
+"dur": 6.197,
+"who": "A",
+"text": "Wer hat die besten Geschäfte gemacht? Wer hat aus einer Million das Maximum herausgeholt?"
+},
+"o_who_1m_en": {
+"dur": 3.07,
+"who": "A",
+"text": "Who made the best deals? Who got the most out of one million?"
+},
+"o_who_x_de": {
+"dur": 6.173,
+"who": "A",
+"text": "Wer hat die besten Geschäfte gemacht? Wer hat aus seinem Budget das Maximum herausgeholt?"
+},
+"o_who_x_en": {
+"dur": 3.07,
+"who": "A",
+"text": "Who made the best deals? Who got the most out of their budget?"
+},
+"o_champions_de": {
+"dur": 3.908,
+"who": "M",
+"text": "Die Auktionsmeister 2026 sind …"
+},
+"o_champions_en": {
+"dur": 3.248,
+"who": "M",
+"text": "Your auction champions 2026 are …"
+},
+"o_champions_tie_de": {
+"dur": 6.452,
+"who": "M",
+"text": "Gleichstand an der Spitze! Unsere Auktionsmeister 2026 sind …"
+},
+"o_champions_tie_en": {
+"dur": 5.306,
+"who": "M",
+"text": "A tie at the top! Your auction champions 2026 are …"
+},
+"o_come_up_de": {
+"dur": 4.871,
+"who": "A",
+"text": "Herzlichen Glückwunsch! Kommt nach vorne – der Pokal wartet auf euch!"
+},
+"o_come_up_en": {
+"dur": 3.7,
+"who": "A",
+"text": "Congratulations! Come on up – the trophy is waiting for you!"
+},
+"o_lift_de": {
+"dur": 1.892,
+"who": "M",
+"text": "Hoch mit dem Pokal!"
+},
+"o_lift_en": {
+"dur": 1.929,
+"who": "M",
+"text": "Lift that trophy!"
+},
+"o_awards_de": {
+"dur": 3.06,
+"who": "A",
+"text": "Und jetzt: Auszeichnungen für jedes Team!"
+},
+"o_awards_en": {
+"dur": 2.191,
+"who": "A",
+"text": "And now: an award for every team!"
+},
+"o_aw_king_de": {
+"dur": 3.377,
+"who": "M",
+"text": "Die Auszeichnung für die Auktionskönige geht an …"
+},
+"o_aw_king_en": {
+"dur": 2.856,
+"who": "M",
+"text": "The award for the Auction Kings goes to …"
+},
+"o_aw_underwear_de": {
+"dur": 3.431,
+"who": "A",
+"text": "Die Auszeichnung für die Unterhosen-Investoren geht an …"
+},
+"o_aw_underwear_en": {
+"dur": 2.639,
+"who": "A",
+"text": "The award for the Underwear Investors goes to …"
+},
+"o_aw_bargain_de": {
+"dur": 2.48,
+"who": "A",
+"text": "Die Schnäppchenjäger des Abends sind …"
+},
+"o_aw_bargain_en": {
+"dur": 2.188,
+"who": "A",
+"text": "The Bargain Hunters of the night are …"
+},
+"o_aw_owngoal_de": {
+"dur": 3.379,
+"who": "A",
+"text": "Die Auszeichnung für das finanzielle Eigentor geht an …"
+},
+"o_aw_owngoal_en": {
+"dur": 2.522,
+"who": "A",
+"text": "The Financial Own-Goal award goes to …"
+},
+"o_aw_transfer_de": {
+"dur": 2.783,
+"who": "A",
+"text": "Die Transfer-Millionäre des Abends sind …"
+},
+"o_aw_transfer_en": {
+"dur": 2.4,
+"who": "A",
+"text": "The Transfer Millionaires of the night are …"
+},
+"o_aw_risk_de": {
+"dur": 2.518,
+"who": "A",
+"text": "Die Risiko-Könige des Abends sind …"
+},
+"o_aw_risk_en": {
+"dur": 2.143,
+"who": "A",
+"text": "The Risk Takers of the night are …"
+},
+"o_aw_lastminute_de": {
+"dur": 2.132,
+"who": "A",
+"text": "Die Last-Minute-Helden sind …"
+},
+"o_aw_lastminute_en": {
+"dur": 1.946,
+"who": "A",
+"text": "The Last-Minute Heroes are …"
+},
+"o_aw_savers_de": {
+"dur": 2.359,
+"who": "A",
+"text": "Die Sparfüchse des Abends sind …"
+},
+"o_aw_savers_en": {
+"dur": 2.191,
+"who": "A",
+"text": "The Budget Savers of the night are …"
+},
+"o_aw_mystery_de": {
+"dur": 2.132,
+"who": "A",
+"text": "Die Mysterium-Jäger sind …"
+},
+"o_aw_mystery_en": {
+"dur": 1.822,
+"who": "A",
+"text": "The Mystery Hunters are …"
+},
+"o_aw_collectors_de": {
+"dur": 2.471,
+"who": "A",
+"text": "Die Sammelwütigen des Abends sind …"
+},
+"o_aw_collectors_en": {
+"dur": 1.99,
+"who": "A",
+"text": "The Collectors of the night are …"
+},
+"o_aw_courage_de": {
+"dur": 2.018,
+"who": "M",
+"text": "Der Mut-Preis geht an …"
+},
+"o_aw_courage_en": {
+"dur": 2.28,
+"who": "M",
+"text": "The Courage Award goes to …"
+},
+"o_aw_fairplay_de": {
+"dur": 2.067,
+"who": "A",
+"text": "Der Fair-Play-Preis geht an …"
+},
+"o_aw_fairplay_en": {
+"dur": 1.921,
+"who": "A",
+"text": "The Fair Play Award goes to …"
+},
+"o_aw_legends_de": {
+"dur": 2.686,
+"who": "A",
+"text": "Die Kabinen-Legenden des Abends sind …"
+},
+"o_aw_legends_en": {
+"dur": 2.397,
+"who": "A",
+"text": "The Dressing-Room Legends of the night are …"
+},
+"o_thanks_de": {
+"dur": 5.151,
+"who": "M",
+"text": "Herzlichen Glückwunsch an unsere Auktionsmeister und vielen Dank an alle Mannschaften."
+},
+"o_thanks_en": {
+"dur": 5.549,
+"who": "M",
+"text": "Congratulations to our auction champions, and thank you to every participating team."
+},
+"o_thanks2_de": {
+"dur": 8.961,
+"who": "A",
+"text": "Am Ende geht es nicht nur um Millionen und Gewinne, sondern um einen großartigen gemeinsamen Abend. Frohe Weihnachten, Christmas United!"
+},
+"o_thanks2_en": {
+"dur": 7.944,
+"who": "A",
+"text": "In the end, it's not just about millions and profits, but about having a fantastic evening together. Merry Christmas, Christmas United!"
+}
+}

@@ -1,0 +1,82 @@
+{
+  "whistle": {
+    "file": "assets/audio/sfx/whistle.mp3",
+    "seconds": 2.25,
+    "description": "referee pea-whistle, short-short-long"
+  },
+  "cheer": {
+    "file": "assets/audio/sfx/cheer.mp3",
+    "seconds": 5.2,
+    "description": "stadium crowd cheering + applause"
+  },
+  "goal": {
+    "file": "assets/audio/sfx/goal.mp3",
+    "seconds": 6.6,
+    "description": "goal celebration: crowd roar, air horns, applause"
+  },
+  "groan": {
+    "file": "assets/audio/sfx/groan.mp3",
+    "seconds": 4.3,
+    "description": "crowd disappointment (falling \"ohhh\")"
+  },
+  "ooh": {
+    "file": "assets/audio/sfx/ooh.mp3",
+    "seconds": 3.9,
+    "description": "dramatic crowd \"Ooooh!\""
+  },
+  "hammer": {
+    "file": "assets/audio/sfx/hammer.mp3",
+    "seconds": 1.8,
+    "description": "auction hammer strike on a sound block"
+  },
+  "hammer3": {
+    "file": "assets/audio/sfx/hammer3.mp3",
+    "seconds": 2.4,
+    "description": "going, going, gone \u2013 three hammer strikes"
+  },
+  "tick": {
+    "file": "assets/audio/sfx/tick.mp3",
+    "seconds": 0.62,
+    "description": "countdown clock tick"
+  },
+  "tickUrgent": {
+    "file": "assets/audio/sfx/tickUrgent.mp3",
+    "seconds": 0.62,
+    "description": "urgent countdown tick with heartbeat pulse"
+  },
+  "kick": {
+    "file": "assets/audio/sfx/kick.mp3",
+    "seconds": 1.3,
+    "description": "football kick impact"
+  },
+  "victory": {
+    "file": "assets/audio/sfx/victory.mp3",
+    "seconds": 5.8,
+    "description": "victory: original brass fanfare + cheering crowd"
+  },
+  "fail": {
+    "file": "assets/audio/sfx/fail.mp3",
+    "seconds": 3.7,
+    "description": "funny failure: muted-trombone \"wah wah wah waaah\""
+  },
+  "legend": {
+    "file": "assets/audio/sfx/legend.mp3",
+    "seconds": 7.9,
+    "description": "legendary reveal: boom, swelling choir, shimmering bells"
+  },
+  "finalWhistle": {
+    "file": "assets/audio/sfx/finalWhistle.mp3",
+    "seconds": 3.7,
+    "description": "final whistle: three long blasts"
+  },
+  "applause": {
+    "file": "assets/audio/sfx/applause.mp3",
+    "seconds": 5.9,
+    "description": "audience applause"
+  },
+  "scratch": {
+    "file": "assets/audio/sfx/scratch.mp3",
+    "seconds": 1.15,
+    "description": "short comedic record scratch"
+  }
+}

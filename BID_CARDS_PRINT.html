@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Gebotskarten / Bid cards (zum Ausdrucken / printable)</title>
+<style>
+  @page { size: A4; margin: 10mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: #111; background: #fff; }
+  .intro { padding: 10mm; max-width: 190mm; margin: auto; }
+  .intro h1 { margin: 0 0 4px; font-size: 20px; }
+  .intro p { margin: 4px 0; font-size: 13px; }
+  .intro label { font-size: 13px; }
+  .intro button { margin-top: 8px; padding: 8px 16px; font-size: 14px; font-weight: 700; cursor: pointer; }
+  .sheet { width: 190mm; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; page-break-after: always; }
+  .card { border: 1.2mm solid #13236e; border-radius: 4mm; height: 66mm; padding: 4mm 5mm; display: flex; flex-direction: column; gap: 2.2mm; position: relative; overflow: hidden; }
+  .card::after { content: ''; position: absolute; right: -10mm; top: -10mm; width: 30mm; height: 30mm; border-radius: 50%; background: #fce003; opacity: .35; }
+  .hd { display: flex; align-items: center; gap: 3mm; }
+  .hd img { width: 11mm; height: 11mm; object-fit: contain; }
+  .hd b { font-size: 12.5px; letter-spacing: .06em; color: #13236e; }
+  .hd span { display: block; font-size: 9px; letter-spacing: .12em; color: #555; }
+  .row { display: flex; align-items: flex-end; gap: 2mm; font-size: 10.5px; }
+  .row .k { white-space: nowrap; font-weight: 700; }
+  .row .k small { display: block; font-weight: 400; color: #666; font-size: 8.5px; }
+  .line { flex: 1; border-bottom: .35mm solid #333; height: 6mm; }
+  .amount { display: flex; align-items: flex-end; gap: 2mm; margin-top: 1mm; }
+  .amount .eur { font-size: 26px; font-weight: 900; color: #13236e; }
+  .amount .box { flex: 1; height: 13mm; border: .5mm solid #13236e; border-radius: 2mm; }
+  .pass { font-size: 10.5px; display: flex; align-items: center; gap: 2mm; }
+  .pass i { display: inline-block; width: 4.5mm; height: 4.5mm; border: .4mm solid #111; }
+  .ft { margin-top: auto; font-size: 8px; color: #555; }
+  @media print { .intro { display: none; } }
+</style>
+</head>
+<body>
+<div class="intro">
+  <h1>Gebotskarten · Bid cards – <span class="grp">The Great Christmas Auction</span></h1>
+  <p><b>DE:</b> Für den Zwei-Bildschirm-Modus: Jedes Team schreibt sein geheimes Gebot auf eine Karte, faltet sie und gibt sie dem Co-Moderator. Der Spielleiter tippt die Beträge auf dem privaten Laptop ein – die Leinwand zeigt nur „bereit“. 8 Karten pro A4-Seite.</p>
+  <p><b>EN:</b> For dual-screen mode: every team writes its sealed bid on a card, folds it and hands it to the co-host. The host types the amounts on the private laptop – the projector only shows “ready”. 8 cards per A4 page.</p>
+  <label>Seiten / pages: <input id="pages" type="number" min="1" max="20" value="3" style="width:60px"></label>
+  <button onclick="build(); window.print()">🖨 Drucken / Print</button>
+</div>
+<div id="out"></div>
+<script src="party-config.js"></script>
+<script>
+  const CFG = window.PARTY_CONFIG || {};
+  const GROUP = ((CFG.eventTitle && (CFG.eventTitle.en || CFG.eventTitle.de)) || "The Great Christmas Auction") + (CFG.groupName ? " · " + CFG.groupName : "");
+  const LOGO = CFG.logo || "assets/brand/emblem.png";
+  const escH = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  document.querySelectorAll(".grp").forEach(e => { e.textContent = GROUP; });
+  function card() {
+    return `<div class="card">
+      <div class="hd"><img class="lg" src="${escH(LOGO)}" alt=""><div><b>GEHEIMES GEBOT · SEALED BID</b><span>${escH(GROUP.toUpperCase())}</span></div></div>
+      <div class="row"><span class="k">Team<small>Team</small></span><span class="line"></span><span class="k">Los Nr.<small>Lot no.</small></span><span class="line" style="max-width:14mm"></span></div>
+      <div class="amount"><span class="eur">€</span><span class="box"></span></div>
+      <div class="pass"><i></i> Wir passen · We pass</div>
+      <div class="row"><span class="k">Kapitän<small>Captain</small></span><span class="line"></span></div>
+      <div class="ft">Spielgeld – kein echtes Geld · Play money only · Betrag deutlich schreiben, z. B. 145.000 · write clearly, e.g. 145,000</div>
+    </div>`;
+  }
+  function build() {
+    const n = Math.max(1, Math.min(20, +document.getElementById('pages').value || 1));
+    document.getElementById('out').innerHTML = Array.from({ length: n }, () => `<div class="sheet">${Array.from({ length: 8 }, card).join('')}</div>`).join('');
+  }
+  build();
+</script>
+</body>
+</html>

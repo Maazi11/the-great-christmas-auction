@@ -1,0 +1,3784 @@
+{
+  "app": "great-antique-auction",
+  "type": "catalogue",
+  "version": 4,
+  "note": "All valuations are deliberately exaggerated, fictional game values for a high-stakes party game with a €1,000,000 budget per team – not real-world market prices or appraisals. Lot stories and provenance are fictional; football items are fictional fan collectibles inspired by the players (never signed, worn or owned by them).",
+  "items": [
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "denarii",
+      "art": "hoard",
+      "year": 0,
+      "region": "europe",
+      "category": "coins",
+      "rarity": 3,
+      "condition": 3,
+      "estimate": 85000,
+      "actual": 180000,
+      "mystery": false,
+      "name": {
+        "de": "Hort römischer Silberdenare",
+        "en": "Hoard of Roman Silver Denarii"
+      },
+      "origin": {
+        "de": "Italien (Rom)",
+        "en": "Italy (Rome)"
+      },
+      "age": {
+        "de": "ca. 50 v. Chr. – 50 n. Chr.",
+        "en": "c. 50 BC – AD 50"
+      },
+      "desc": {
+        "de": "Ein Tonkrug mit 120 Silbermünzen – vollständige Horte mit bekanntem Fundort sind bei Sammlern heiß begehrt.",
+        "en": "A clay pot holding 120 silver coins – complete hoards with a known find spot are exactly what collectors crave."
+      },
+      "history": {
+        "de": "Der Denar war jahrhundertelang das Rückgrat des römischen Geldes. In unsicheren Zeiten vergruben Menschen ihr Erspartes – und kamen manchmal nie zurück, um es zu holen.",
+        "en": "The denarius was the backbone of Roman money for centuries. In troubled times people buried their savings – and sometimes never came back for them."
+      },
+      "fact": {
+        "de": "Das Wort „Denar“ lebt im spanischen „dinero“ und im arabischen „Dinar“ weiter.",
+        "en": "The word 'denarius' lives on in Spanish 'dinero' and in the Arabic 'dinar'."
+      },
+      "verdict": {
+        "de": "Die Experten bestätigen: Der Hort ist vollständig und enthält mehrere seltene Prägungen.",
+        "en": "Experts confirm the hoard is complete and contains several rare issues."
+      },
+      "code": "A001",
+      "img": "assets/images/antiques/antique_hoard_of_roman_silver_denarii.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A001.jpg",
+      "imageStatus": "photo",
+      "appearance": "a terracotta storage pot overflowing with worn ancient Roman silver denarius coins, a few coins spilled on the surface",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a terracotta storage pot overflowing with worn ancient Roman silver denarius coins, a few coins spilled on the surface.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "aureus",
+      "art": "coin:gold",
+      "year": 20,
+      "region": "europe",
+      "category": "coins",
+      "rarity": 4,
+      "condition": 4,
+      "estimate": 115000,
+      "actual": 275000,
+      "mystery": false,
+      "name": {
+        "de": "Römischer Goldaureus",
+        "en": "Roman Gold Aureus"
+      },
+      "origin": {
+        "de": "Italien (Rom)",
+        "en": "Italy (Rome)"
+      },
+      "age": {
+        "de": "ca. 20 n. Chr.",
+        "en": "c. AD 20"
+      },
+      "desc": {
+        "de": "Eine einzelne Goldmünze in nahezu perfektem Zustand – das Porträt ist noch gestochen scharf.",
+        "en": "A single gold coin in near-perfect condition – the portrait is still razor-sharp."
+      },
+      "history": {
+        "de": "Der Aureus war die Goldmünze Roms und 25 Silberdenare wert. Soldaten erhielten manchmal Goldprämien – damit ihre Loyalität gesichert blieb.",
+        "en": "The aureus was Rome's gold coin, worth 25 silver denarii. Soldiers were sometimes paid gold bonuses to keep them loyal."
+      },
+      "fact": {
+        "de": "Gold rostet nicht – deshalb wirken antike Goldmünzen oft fast wie frisch geprägt.",
+        "en": "Gold does not corrode, so ancient gold coins can look almost freshly struck."
+      },
+      "verdict": {
+        "de": "Eine seltene Porträtvariante – die Münzexperten sind begeistert.",
+        "en": "A rare portrait variant – the coin specialists are thrilled."
+      },
+      "code": "A002",
+      "img": "assets/images/antiques/antique_roman_gold_aureus.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A002.jpg",
+      "imageStatus": "photo",
+      "appearance": "a single ancient Roman gold coin with an emperor’s laurelled profile and Latin legend, razor-sharp strike, warm gold lustre",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a single ancient Roman gold coin with an emperor’s laurelled profile and Latin legend, razor-sharp strike, warm gold lustre.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "scarab",
+      "art": "scarab",
+      "year": -1300,
+      "region": "africa",
+      "category": "jewellery",
+      "rarity": 3,
+      "condition": 4,
+      "estimate": 70000,
+      "actual": 30000,
+      "mystery": true,
+      "name": {
+        "de": "Ägyptisches Skarabäus-Amulett",
+        "en": "Egyptian Scarab Amulet"
+      },
+      "origin": {
+        "de": "Ägypten",
+        "en": "Egypt"
+      },
+      "age": {
+        "de": "ca. 1300 v. Chr. (angeblich)",
+        "en": "c. 1300 BC (claimed)"
+      },
+      "desc": {
+        "de": "Blaue Fayence mit Hieroglyphen auf der Unterseite – genau so, wie man es am Hof eines Pharaos getragen hätte.",
+        "en": "Blue faience with hieroglyphs on the underside – just what a pharaoh's court would have worn."
+      },
+      "history": {
+        "de": "Der Skarabäus stand im alten Ägypten für Wiedergeburt und die aufgehende Sonne. Über die Jahrhunderte wurden Millionen solcher Amulette hergestellt.",
+        "en": "In ancient Egypt the scarab beetle stood for rebirth and the rising sun. Millions of scarab amulets were made over the centuries."
+      },
+      "fact": {
+        "de": "Nach der Entdeckung des Grabs von Tutanchamun 1922 überschwemmte eine „Ägyptomanie“ Europa mit Souvenir-Kopien.",
+        "en": "After Tutankhamun's tomb was found in 1922, a wave of 'Egyptomania' flooded Europe with souvenir copies."
+      },
+      "verdict": {
+        "de": "Autsch: eine Souvenir-Kopie aus den 1920ern. Hübsche Deko – aber kein Pharao hat sie je gesehen.",
+        "en": "Ouch: a 1920s souvenir copy. Nice decoration – but no pharaoh ever laid eyes on it."
+      },
+      "code": "A003",
+      "img": "assets/images/antiques/antique_egyptian_scarab_amulet.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A003.jpg",
+      "imageStatus": "photo",
+      "appearance": "a small ancient Egyptian scarab amulet in glazed blue faience with hieroglyphs on the base",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a small ancient Egyptian scarab amulet in glazed blue faience with hieroglyphs on the base.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "trap"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "mask",
+      "art": "mask",
+      "year": -600,
+      "region": "africa",
+      "category": "sculpture",
+      "rarity": 5,
+      "condition": 3,
+      "estimate": 225000,
+      "actual": 470000,
+      "mystery": true,
+      "name": {
+        "de": "Vergoldete ägyptische Totenmaske",
+        "en": "Gilded Egyptian Funerary Mask"
+      },
+      "origin": {
+        "de": "Ägypten",
+        "en": "Egypt"
+      },
+      "age": {
+        "de": "ca. 600 v. Chr.",
+        "en": "c. 600 BC"
+      },
+      "desc": {
+        "de": "Vergoldete Kartonage mit eingelegten Glasaugen – gefertigt, um eine Seele auf ihrer Reise ins Jenseits zu schützen.",
+        "en": "Gilded cartonnage with inlaid glass eyes – made to protect a soul on its journey to the afterlife."
+      },
+      "history": {
+        "de": "Die Ägypter glaubten, das Gesicht des Toten müsse erhalten bleiben, damit die Seele ihren Körper wiedererkennt. Wohlhabende Familien ließen Masken aus vergoldetem Leinen und Gips anfertigen.",
+        "en": "Egyptians believed the face of the dead had to be preserved so the soul could recognise its body. Wealthy families commissioned masks of gilded linen and plaster."
+      },
+      "fact": {
+        "de": "Kartonage ist eine Art antikes Pappmaché aus Schichten von Leinen oder Papyrus und Gips.",
+        "en": "Cartonnage is a kind of ancient papier-mâché made from layers of linen or papyrus and plaster."
+      },
+      "verdict": {
+        "de": "Echt und mit dokumentierter alter Sammlungsgeschichte – ein Stück in Museumsqualität.",
+        "en": "Authentic, with a documented old collection history – a museum-grade piece."
+      },
+      "code": "A004",
+      "img": "assets/images/antiques/antique_gilded_egyptian_funerary_mask.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A004.jpg",
+      "imageStatus": "photo",
+      "appearance": "a gilded ancient Egyptian funerary mask with inlaid glass eyes and a blue-and-gold striped headdress",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a gilded ancient Egyptian funerary mask with inlaid glass eyes and a blue-and-gold striped headdress.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "longsword",
+      "art": "sword",
+      "year": 1350,
+      "region": "europe",
+      "category": "weapons",
+      "rarity": 4,
+      "condition": 3,
+      "estimate": 105000,
+      "actual": 220000,
+      "mystery": false,
+      "name": {
+        "de": "Mittelalterliches Ritterlangschwert",
+        "en": "Medieval Knight's Longsword"
+      },
+      "origin": {
+        "de": "Deutschland",
+        "en": "Germany"
+      },
+      "age": {
+        "de": "14. Jahrhundert",
+        "en": "14th century"
+      },
+      "desc": {
+        "de": "Eine zweischneidige Klinge mit Meistermarke aus einer berühmten Klingenschmiedestadt.",
+        "en": "A double-edged blade bearing a maker's mark from a famous blade-smithing town."
+      },
+      "history": {
+        "de": "Solingen und Passau waren in ganz Europa für ihre Klingen berühmt. Solche Schwerter waren teure Statussymbole und wurden oft über Generationen vererbt.",
+        "en": "Solingen and Passau were famous across Europe for their blades. Swords like this were expensive status symbols, often handed down for generations."
+      },
+      "fact": {
+        "de": "Ein echtes Langschwert wog nur etwa 1,2–1,5 kg – viel weniger, als viele Filme vermuten lassen.",
+        "en": "A real longsword weighed only about 1.2–1.5 kg – far lighter than many films suggest."
+      },
+      "verdict": {
+        "de": "Originale Klinge und originales Gefäß – eine seltene Kombination!",
+        "en": "Original blade and original hilt – a rare combination!"
+      },
+      "code": "A005",
+      "img": "assets/images/antiques/antique_medieval_knights_longsword.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A005.jpg",
+      "imageStatus": "photo",
+      "appearance": "a medieval European double-edged longsword with a cruciform bronze guard and leather-wrapped grip",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a medieval European double-edged longsword with a cruciform bronze guard and leather-wrapped grip.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "katana",
+      "art": "katana",
+      "year": 1700,
+      "region": "asia",
+      "category": "weapons",
+      "rarity": 4,
+      "condition": 4,
+      "estimate": 140000,
+      "actual": 180000,
+      "mystery": false,
+      "name": {
+        "de": "Samurai-Katana",
+        "en": "Samurai Katana"
+      },
+      "origin": {
+        "de": "Japan",
+        "en": "Japan"
+      },
+      "age": {
+        "de": "Edo-Zeit, ca. 1700",
+        "en": "Edo period, c. 1700"
+      },
+      "desc": {
+        "de": "Eine gebogene Klinge mit wunderschöner, welliger Härtelinie (Hamon) und lackierter Scheide.",
+        "en": "A curved blade with a beautiful wavy temper line (hamon) and a lacquered scabbard."
+      },
+      "history": {
+        "de": "In der friedlichen Edo-Zeit wurden Schwerter eher zum Statussymbol der Samurai als zur Alltagswaffe. Das Polieren einer Klinge konnte einen Spezialisten wochenlang beschäftigen.",
+        "en": "During the peaceful Edo period, swords became symbols of samurai status rather than everyday weapons. Polishing a single blade could keep a specialist busy for weeks."
+      },
+      "fact": {
+        "de": "Der Hamon entsteht, weil die Klinge vor dem Abschrecken unterschiedlich dick mit Lehm bestrichen wird.",
+        "en": "The hamon appears because the blade is coated with clay of different thickness before quenching."
+      },
+      "verdict": {
+        "de": "Echt, aber die Klinge wurde zu stark nachpoliert – der Wert liegt etwas niedriger.",
+        "en": "Genuine, but the blade was re-polished too aggressively – worth a bit less."
+      },
+      "code": "A006",
+      "img": "assets/images/antiques/antique_samurai_katana.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A006.jpg",
+      "imageStatus": "photo",
+      "appearance": "an Edo-period Japanese katana with a visible wavy hamon temper line, displayed with its red-black lacquered scabbard",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: an Edo-period Japanese katana with a visible wavy hamon temper line, displayed with its red-black lacquered scabbard.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "fair"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "goldwatch",
+      "art": "pocketwatch:gold",
+      "year": 1890,
+      "region": "europe",
+      "category": "timepieces",
+      "rarity": 3,
+      "condition": 5,
+      "estimate": 65000,
+      "actual": 160000,
+      "mystery": false,
+      "name": {
+        "de": "Schweizer Goldtaschenuhr",
+        "en": "Swiss Gold Pocket Watch"
+      },
+      "origin": {
+        "de": "Schweiz",
+        "en": "Switzerland"
+      },
+      "age": {
+        "de": "ca. 1890",
+        "en": "c. 1890"
+      },
+      "desc": {
+        "de": "18-Karat-Goldgehäuse, Emaille-Zifferblatt und ein Uhrwerk mit Repetition, das die Stunden schlägt.",
+        "en": "18-carat gold case, enamel dial and a repeater movement that chimes the hours."
+      },
+      "history": {
+        "de": "Im 19. Jahrhundert wurden Schweizer Täler wie das Vallée de Joux zum Zentrum der Uhrmacherei. Mit einer Repetition konnte man die Uhrzeit im Dunkeln hören.",
+        "en": "In the 19th century, Swiss valleys such as the Vallée de Joux became the heart of watchmaking. A repeater let its owner hear the time in the dark."
+      },
+      "fact": {
+        "de": "Vor dem elektrischen Licht waren Repetitionsuhren die einzige Möglichkeit, nachts die Zeit zu „lesen“.",
+        "en": "Before electric light, repeating watches were the only way to 'read' the time at night."
+      },
+      "verdict": {
+        "de": "Das Werk läuft einwandfrei und ist signiert – Sammler zahlen dafür einen Aufpreis.",
+        "en": "The movement runs perfectly and is signed – collectors pay a premium for that."
+      },
+      "code": "A007",
+      "img": "assets/images/antiques/antique_swiss_gold_pocket_watch.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A007.jpg",
+      "imageStatus": "photo",
+      "appearance": "an 1890s Swiss 18-carat gold pocket watch with white enamel dial and Roman numerals, bow and crown on top",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: an 1890s Swiss 18-carat gold pocket watch with white enamel dial and Roman numerals, bow and crown on top.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "railwatch",
+      "art": "pocketwatch:silver",
+      "year": 1910,
+      "region": "americas",
+      "category": "timepieces",
+      "rarity": 2,
+      "condition": 3,
+      "estimate": 40000,
+      "actual": 40000,
+      "mystery": false,
+      "name": {
+        "de": "Eisenbahner-Taschenuhr",
+        "en": "Railway Pocket Watch"
+      },
+      "origin": {
+        "de": "USA",
+        "en": "USA"
+      },
+      "age": {
+        "de": "ca. 1910",
+        "en": "c. 1910"
+      },
+      "desc": {
+        "de": "Eine robuste Silberuhr, gebaut, damit die Züge pünktlich fahren.",
+        "en": "A sturdy silver watch built to keep the trains on time."
+      },
+      "history": {
+        "de": "Nach schweren Zugunglücken durch ungenaue Uhren führten US-Eisenbahnen in den 1890er-Jahren strenge Standards für Schaffneruhren ein.",
+        "en": "After serious train accidents caused by inaccurate clocks, American railroads introduced strict standards for conductors' watches in the 1890s."
+      },
+      "fact": {
+        "de": "Die Eisenbahnzeit trug überhaupt erst zur Einführung von Zeitzonen bei.",
+        "en": "Railway time is one of the reasons standard time zones were introduced in the first place."
+      },
+      "verdict": {
+        "de": "Solide, aber sehr verbreitet – davon wurden Tausende gebaut.",
+        "en": "Solid, but very common – thousands of these were made."
+      },
+      "code": "A008",
+      "img": "assets/images/antiques/antique_railway_pocket_watch.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A008.jpg",
+      "imageStatus": "photo",
+      "appearance": "a sturdy early-20th-century silver railroad pocket watch with bold black numerals",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a sturdy early-20th-century silver railroad pocket watch with bold black numerals.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "fair"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "landscape",
+      "art": "painting",
+      "year": 1650,
+      "region": "europe",
+      "category": "paintings",
+      "rarity": 4,
+      "condition": 3,
+      "estimate": 160000,
+      "actual": 60000,
+      "mystery": true,
+      "name": {
+        "de": "Niederländische Landschaft des Goldenen Zeitalters",
+        "en": "Dutch Golden Age Landscape"
+      },
+      "origin": {
+        "de": "Niederlande",
+        "en": "Netherlands"
+      },
+      "age": {
+        "de": "17. Jahrhundert (zugeschrieben)",
+        "en": "17th century (attributed)"
+      },
+      "desc": {
+        "de": "Windmühlen, ein stürmischer Himmel und eine winzige Signatur in der Ecke – stammt es aus der Werkstatt eines Alten Meisters?",
+        "en": "Windmills, a stormy sky and a tiny signature in the corner – could it come from an Old Master's workshop?"
+      },
+      "history": {
+        "de": "Im 17. Jahrhundert gab es in der Niederländischen Republik so viele Maler, dass auch gewöhnliche Haushalte Kunst kauften. Landschaften mit dramatischem Himmel waren besonders beliebt.",
+        "en": "In the 1600s the Dutch Republic had so many painters that ordinary households bought art. Landscapes with dramatic skies were especially popular."
+      },
+      "fact": {
+        "de": "Experten nutzen Röntgenaufnahmen und Farbanalysen, um spätere Kopien zu entlarven.",
+        "en": "Experts use X-rays and paint analysis to unmask later copies."
+      },
+      "verdict": {
+        "de": "Die Farbe enthält ein Pigment, das es erst ab dem 19. Jahrhundert gab – eine spätere Kopie mit gefälschter Signatur!",
+        "en": "The paint contains a pigment that didn't exist before the 1800s – a later copy with a fake signature!"
+      },
+      "code": "A009",
+      "img": "assets/images/antiques/antique_dutch_golden_age_landscape.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A009.jpg",
+      "imageStatus": "photo",
+      "appearance": "a 17th-century Dutch Golden Age oil landscape with a windmill under a stormy sky, in an ornate gilt frame",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a 17th-century Dutch Golden Age oil landscape with a windmill under a stormy sky, in an ornate gilt frame.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "trap"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "portrait",
+      "art": "portrait",
+      "year": 1780,
+      "region": "europe",
+      "category": "paintings",
+      "rarity": 3,
+      "condition": 4,
+      "estimate": 95000,
+      "actual": 235000,
+      "mystery": false,
+      "name": {
+        "de": "Porträt einer französischen Adligen",
+        "en": "Portrait of a French Noblewoman"
+      },
+      "origin": {
+        "de": "Frankreich",
+        "en": "France"
+      },
+      "age": {
+        "de": "ca. 1780",
+        "en": "c. 1780"
+      },
+      "desc": {
+        "de": "Eine elegante Dame in Seide mit gepudertem Haar, gemalt kurz vor der Revolution.",
+        "en": "An elegant lady in silk with powdered hair, painted shortly before the Revolution."
+      },
+      "history": {
+        "de": "Porträts waren Statussymbole des französischen Adels. Nach 1789 wurden viele versteckt, verkauft oder gingen verloren, als Adlige aus dem Land flohen.",
+        "en": "Portraits were status symbols of the French nobility. After 1789 many were hidden, sold or lost as aristocrats fled the country."
+      },
+      "fact": {
+        "de": "Gepudertes Haar war so in Mode, dass Großbritannien ab 1795 sogar Haarpuder besteuerte.",
+        "en": "Powdered hair was so fashionable that Britain even taxed hair powder from 1795."
+      },
+      "verdict": {
+        "de": "Die Reinigung brachte die originalen, leuchtenden Farben zum Vorschein – ein echtes Juwel.",
+        "en": "Cleaning revealed the original brilliant colours – a real gem."
+      },
+      "code": "A010",
+      "img": "assets/images/antiques/antique_portrait_of_a_french_noblewoman.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A010.jpg",
+      "imageStatus": "photo",
+      "appearance": "a late-18th-century French oval oil portrait of an aristocratic lady with powdered hair and a blue silk dress, gilt oval frame",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a late-18th-century French oval oil portrait of an aristocratic lady with powdered hair and a blue silk dress, gilt oval frame.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "necklace",
+      "art": "necklace",
+      "year": 600,
+      "region": "mediterranean",
+      "category": "jewellery",
+      "rarity": 4,
+      "condition": 4,
+      "estimate": 110000,
+      "actual": 240000,
+      "mystery": false,
+      "name": {
+        "de": "Byzantinische Goldkette",
+        "en": "Byzantine Gold Necklace"
+      },
+      "origin": {
+        "de": "Türkei (Konstantinopel)",
+        "en": "Turkey (Constantinople)"
+      },
+      "age": {
+        "de": "ca. 600 n. Chr.",
+        "en": "c. AD 600"
+      },
+      "desc": {
+        "de": "Goldglieder mit Granaten und Perlen – Schmuck, würdig eines kaiserlichen Hofes.",
+        "en": "Gold links set with garnets and pearls – jewellery fit for an imperial court."
+      },
+      "history": {
+        "de": "Konstantinopel war jahrhundertelang die reichste Stadt Europas. Seine Goldschmiede verbanden römische Techniken mit östlichen Stilen.",
+        "en": "For centuries Constantinople was the richest city in Europe. Its goldsmiths combined Roman techniques with eastern styles."
+      },
+      "fact": {
+        "de": "Im Byzantinischen Reich waren bestimmte Farben und Edelsteine per Gesetz dem Kaiser und seinem Hof vorbehalten.",
+        "en": "In the Byzantine Empire, certain colours and gems were reserved by law for the emperor and his court."
+      },
+      "verdict": {
+        "de": "Echt und ungewöhnlich vollständig – genau das, worum sich Sammler streiten.",
+        "en": "Authentic and unusually complete – exactly what collectors fight over."
+      },
+      "code": "A011",
+      "img": "assets/images/antiques/antique_byzantine_gold_necklace.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A011.jpg",
+      "imageStatus": "photo",
+      "appearance": "a Byzantine gold necklace of square gold links set with red garnets and pearls with a garnet pendant",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a Byzantine gold necklace of square gold links set with red garnets and pearls with a garnet pendant.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "brooch",
+      "art": "brooch",
+      "year": 1870,
+      "region": "europe",
+      "category": "jewellery",
+      "rarity": 3,
+      "condition": 4,
+      "estimate": 60000,
+      "actual": 145000,
+      "mystery": false,
+      "name": {
+        "de": "Viktorianische Rubinbrosche",
+        "en": "Victorian Ruby Brooch"
+      },
+      "origin": {
+        "de": "England",
+        "en": "England"
+      },
+      "age": {
+        "de": "ca. 1870",
+        "en": "c. 1870"
+      },
+      "desc": {
+        "de": "Eine Goldbrosche mit einem zentralen Rubin, umgeben von funkelnden Steinen.",
+        "en": "A gold brooch with a central ruby surrounded by sparkling stones."
+      },
+      "history": {
+        "de": "Königin Victoria prägte jahrzehntelang die Mode, und Schmuck wurde zu einer eigenen Sprache – Edelsteine konnten geheime Botschaften tragen.",
+        "en": "Queen Victoria set fashion for decades, and jewellery became a language of its own – gems could carry secret messages."
+      },
+      "fact": {
+        "de": "„Akrostischer“ Schmuck bildete Wörter aus den Anfangsbuchstaben der Steine – auf Englisch ergab Ruby, Emerald, Garnet, Amethyst, Ruby, Diamond das Wort REGARD.",
+        "en": "'Acrostic' jewellery spelled words with the first letters of its gems – Ruby, Emerald, Garnet, Amethyst, Ruby, Diamond = REGARD."
+      },
+      "verdict": {
+        "de": "Der Rubin ist natürlich, nicht synthetisch – hervorragende Nachrichten!",
+        "en": "The ruby is natural, not synthetic – excellent news!"
+      },
+      "code": "A012",
+      "img": "assets/images/antiques/antique_victorian_ruby_brooch.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A012.jpg",
+      "imageStatus": "photo",
+      "appearance": "a Victorian gold brooch with a large central ruby surrounded by small diamonds",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a Victorian gold brooch with a large central ruby surrounded by small diamonds.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "isfahan",
+      "art": "carpet:red",
+      "year": 1880,
+      "region": "middleeast",
+      "category": "textiles",
+      "rarity": 3,
+      "condition": 4,
+      "estimate": 90000,
+      "actual": 210000,
+      "mystery": false,
+      "name": {
+        "de": "Persischer Isfahan-Teppich",
+        "en": "Persian Isfahan Carpet"
+      },
+      "origin": {
+        "de": "Iran",
+        "en": "Iran"
+      },
+      "age": {
+        "de": "ca. 1880",
+        "en": "c. 1880"
+      },
+      "desc": {
+        "de": "Handgeknüpft aus Wolle und Seide mit rund einer Million Knoten pro Quadratmeter.",
+        "en": "Hand-knotted wool and silk with around a million knots per square metre."
+      },
+      "history": {
+        "de": "Isfahan war die Hauptstadt des safawidischen Persiens und ein Zentrum der Teppichknüpferei. An einem solchen Teppich arbeitete ein Team oft über ein Jahr.",
+        "en": "Isfahan was the capital of Safavid Persia and a centre of carpet weaving. A carpet like this could keep a team of weavers busy for over a year."
+      },
+      "fact": {
+        "de": "Einem beliebten Spruch zufolge bauen Knüpfer absichtlich einen kleinen „Fehler“ ein – denn nur Gott sei vollkommen.",
+        "en": "According to a popular saying, weavers add a deliberate small 'mistake' – because only God is perfect."
+      },
+      "verdict": {
+        "de": "Naturfarben und kaum Abnutzung – ein Spitzenstück.",
+        "en": "Natural dyes and hardly any wear – a top-quality piece."
+      },
+      "code": "A013",
+      "img": "assets/images/antiques/antique_persian_isfahan_carpet.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A013.jpg",
+      "imageStatus": "photo",
+      "appearance": "a hand-knotted 19th-century Persian Isfahan carpet in deep red, navy and ivory with a central medallion, partly unrolled",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a hand-knotted 19th-century Persian Isfahan carpet in deep red, navy and ivory with a central medallion, partly unrolled.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "kilim",
+      "art": "carpet:blue",
+      "year": 1920,
+      "region": "asia",
+      "category": "textiles",
+      "rarity": 2,
+      "condition": 2,
+      "estimate": 65000,
+      "actual": 70000,
+      "mystery": false,
+      "name": {
+        "de": "Kaukasischer Kelim",
+        "en": "Caucasian Kilim"
+      },
+      "origin": {
+        "de": "Aserbaidschan",
+        "en": "Azerbaijan"
+      },
+      "age": {
+        "de": "ca. 1920",
+        "en": "c. 1920"
+      },
+      "desc": {
+        "de": "Kräftige geometrische Muster in Indigoblau und Krapprot.",
+        "en": "Bold geometric patterns in indigo blue and madder red."
+      },
+      "history": {
+        "de": "Kelims werden flach gewebt statt geknüpft. Nomadenfamilien nutzten sie als Bodenbelag, Decke und sogar als Zelttür.",
+        "en": "Kilims are flat-woven rather than knotted. Nomadic families used them as floor coverings, blankets and even tent doors."
+      },
+      "fact": {
+        "de": "Mit der Krappwurzel werden Textilien seit Jahrtausenden rot gefärbt.",
+        "en": "Madder root has been used to dye textiles red for thousands of years."
+      },
+      "verdict": {
+        "de": "Schön, aber Mottenschäden und Reparaturen drücken den Wert.",
+        "en": "Pretty, but moth damage and repairs drag the value down."
+      },
+      "code": "A014",
+      "img": "assets/images/antiques/antique_caucasian_kilim.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A014.jpg",
+      "imageStatus": "photo",
+      "appearance": "an early-20th-century Caucasian flat-woven kilim with bold geometric diamonds in indigo and madder red",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: an early-20th-century Caucasian flat-woven kilim with bold geometric diamonds in indigo and madder red.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "fair"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "mingvase",
+      "art": "vase",
+      "year": 1450,
+      "region": "asia",
+      "category": "ceramics",
+      "rarity": 5,
+      "condition": 4,
+      "estimate": 165000,
+      "actual": 410000,
+      "mystery": true,
+      "name": {
+        "de": "Chinesische Blau-Weiß-Vase",
+        "en": "Chinese Blue-and-White Vase"
+      },
+      "origin": {
+        "de": "China",
+        "en": "China"
+      },
+      "age": {
+        "de": "Ming-Stil, 15. Jahrhundert?",
+        "en": "Ming style, 15th century?"
+      },
+      "desc": {
+        "de": "Kobaltblaue Drachen auf weißem Porzellan – aber ist es wirklich Ming oder eine spätere Nachahmung?",
+        "en": "Cobalt-blue dragons on white porcelain – but is it really Ming, or a later imitation?"
+      },
+      "history": {
+        "de": "Chinesisches Porzellan wurde in Europa so bewundert, dass man es „weißes Gold“ nannte. Ming-Muster wurden über Jahrhunderte nachgeahmt.",
+        "en": "Chinese porcelain was so admired in Europe that people called it 'white gold'. Ming designs were imitated for centuries."
+      },
+      "fact": {
+        "de": "Das erste europäische Porzellan gelang um 1710 in Meißen in Sachsen.",
+        "en": "European porcelain was first successfully made in Meissen, Saxony, around 1710."
+      },
+      "verdict": {
+        "de": "JACKPOT! Echte kaiserliche Ware aus dem 15. Jahrhundert – die Überraschung des Abends!",
+        "en": "JACKPOT! Genuine 15th-century imperial ware – the surprise of the night!"
+      },
+      "code": "A015",
+      "img": "assets/images/antiques/antique_chinese_blue_and_white_vase.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A015.jpg",
+      "imageStatus": "photo",
+      "appearance": "a 15th-century-style Chinese blue-and-white porcelain vase painted with a cobalt dragon",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a 15th-century-style Chinese blue-and-white porcelain vase painted with a cobalt dragon.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "qingbowl",
+      "art": "bowl",
+      "year": 1750,
+      "region": "asia",
+      "category": "ceramics",
+      "rarity": 4,
+      "condition": 5,
+      "estimate": 90000,
+      "actual": 30000,
+      "mystery": true,
+      "name": {
+        "de": "Porzellanschale „Famille Rose“",
+        "en": "Famille-Rose Porcelain Bowl"
+      },
+      "origin": {
+        "de": "China",
+        "en": "China"
+      },
+      "age": {
+        "de": "Qing-Marke, 18. Jahrhundert",
+        "en": "Qing mark, 18th century"
+      },
+      "desc": {
+        "de": "Zarte rosa Emailblüten und eine kaiserliche Regierungsmarke auf dem Boden.",
+        "en": "Delicate pink enamel flowers and an imperial reign mark on the base."
+      },
+      "history": {
+        "de": "Rosa Emailfarben der „Famille Rose“ kamen am Qing-Hof im frühen 18. Jahrhundert in Mode. Regierungsmarken wurden später allerdings häufig kopiert.",
+        "en": "Pink 'famille rose' enamels became fashionable at the Qing court in the early 18th century. Reign marks, however, were often copied later."
+      },
+      "fact": {
+        "de": "Eine Regierungsmarke nennt den Kaiser – sagt aber nichts Sicheres darüber, wann das Stück wirklich entstand.",
+        "en": "A reign mark names the emperor – but says nothing certain about when the piece was really made."
+      },
+      "verdict": {
+        "de": "Zu perfekt, um wahr zu sein: eine Reproduktion aus dem 20. Jahrhundert.",
+        "en": "Too perfect to be true: a 20th-century reproduction."
+      },
+      "code": "A016",
+      "img": "assets/images/antiques/antique_famille_rose_porcelain_bowl.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A016.jpg",
+      "imageStatus": "photo",
+      "appearance": "a Chinese famille-rose porcelain bowl with delicate pink enamel flowers and a gilt rim",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a Chinese famille-rose porcelain bowl with delicate pink enamel flowers and a gilt rim.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "trap"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "violin",
+      "art": "violin",
+      "year": 1720,
+      "region": "europe",
+      "category": "instruments",
+      "rarity": 4,
+      "condition": 4,
+      "estimate": 155000,
+      "actual": 310000,
+      "mystery": false,
+      "name": {
+        "de": "Geige aus einer Cremoneser Werkstatt",
+        "en": "Cremona Workshop Violin"
+      },
+      "origin": {
+        "de": "Italien (Cremona)",
+        "en": "Italy (Cremona)"
+      },
+      "age": {
+        "de": "ca. 1720",
+        "en": "c. 1720"
+      },
+      "desc": {
+        "de": "Geflammter Ahornboden und ein warmer, goldroter Lack – aus der Stadt der großen Geigenbauer.",
+        "en": "Flamed maple back and a warm golden-red varnish – from the city of the great violin makers."
+      },
+      "history": {
+        "de": "In Cremona wirkten die Familien Amati, Guarneri und Stradivari. Instrumente aus den Werkstätten der Stadt spielen Spitzensolisten noch heute.",
+        "en": "Cremona was home to the Amati, Guarneri and Stradivari families. Instruments from the city's workshops are still played by top soloists today."
+      },
+      "fact": {
+        "de": "Wissenschaftler streiten bis heute, ob Holz, Lack oder Handwerk den berühmten Cremoneser Klang erklären.",
+        "en": "Scientists still argue whether wood, varnish or craftsmanship explains the famous Cremona sound."
+      },
+      "verdict": {
+        "de": "Bestätigt: echte Cremoneser Werkstattarbeit – kein Stradivari, aber sehr respektabel!",
+        "en": "Confirmed: genuine Cremona workshop – not a Stradivari, but very respectable!"
+      },
+      "code": "A017",
+      "img": "assets/images/antiques/antique_cremona_workshop_violin.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A017.jpg",
+      "imageStatus": "photo",
+      "appearance": "an early-18th-century Italian violin with flamed maple back and golden-red varnish, scroll and pegs visible",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: an early-18th-century Italian violin with flamed maple back and golden-red varnish, scroll and pegs visible.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "gramophone",
+      "art": "gramophone",
+      "year": 1910,
+      "region": "europe",
+      "category": "instruments",
+      "rarity": 2,
+      "condition": 3,
+      "estimate": 45000,
+      "actual": 50000,
+      "mystery": false,
+      "name": {
+        "de": "Trichtergrammophon",
+        "en": "Horn Gramophone"
+      },
+      "origin": {
+        "de": "Deutschland",
+        "en": "Germany"
+      },
+      "age": {
+        "de": "ca. 1910",
+        "en": "c. 1910"
+      },
+      "desc": {
+        "de": "Ein Messingtrichter wie eine riesige Blüte, der Schellackplatten per Handkurbel abspielt.",
+        "en": "A brass horn like a giant flower, playing shellac records with a hand crank."
+      },
+      "history": {
+        "de": "Der in Hannover geborene Emil Berliner meldete 1887 das Grammophon mit flachen Schallplatten zum Patent an. Wenige Jahrzehnte später kam Musik in Wohnzimmer auf der ganzen Welt.",
+        "en": "Hanover-born Emile Berliner patented the gramophone and flat disc records in 1887. Within a few decades, music had arrived in living rooms all over the world."
+      },
+      "fact": {
+        "de": "Schellackplatten drehen sich mit etwa 78 Umdrehungen pro Minute.",
+        "en": "Shellac records spin at about 78 revolutions per minute."
+      },
+      "verdict": {
+        "de": "Funktioniert, aber der Trichter ist ein späterer Ersatz.",
+        "en": "It works, but the horn is a later replacement."
+      },
+      "code": "A018",
+      "img": "assets/images/antiques/antique_horn_gramophone.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A018.jpg",
+      "imageStatus": "photo",
+      "appearance": "an Edwardian horn gramophone with a large brass flower horn on a dark wooden case with hand crank",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: an Edwardian horn gramophone with a large brass flower horn on a dark wooden case with hand crank.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "fair"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "louischair",
+      "art": "chair",
+      "year": 1750,
+      "region": "europe",
+      "category": "furniture",
+      "rarity": 3,
+      "condition": 3,
+      "estimate": 80000,
+      "actual": 170000,
+      "mystery": false,
+      "name": {
+        "de": "Louis-XV-Sessel",
+        "en": "Louis XV Armchair"
+      },
+      "origin": {
+        "de": "Frankreich",
+        "en": "France"
+      },
+      "age": {
+        "de": "ca. 1750",
+        "en": "c. 1750"
+      },
+      "desc": {
+        "de": "Geschnitztes Nussbaumholz mit geschwungenen Beinen und originalem Seidenbezug.",
+        "en": "Carved walnut with curved legs and the original silk upholstery."
+      },
+      "history": {
+        "de": "Unter Ludwig XV. wurden französische Möbel leichter, geschwungener und verspielter – der Rokoko-Stil. Pariser Möbeltischler waren in strengen Zünften organisiert.",
+        "en": "Under Louis XV, French furniture became lighter, curvier and more playful – the Rococo style. Paris furniture makers were organised in strict guilds."
+      },
+      "fact": {
+        "de": "Pariser Zunftmeister schlugen oft ihren Namen ins Gestell – ein solcher Stempel kann den Wert vervielfachen.",
+        "en": "Parisian guild masters often stamped their name into the frame – such a stamp can multiply the value."
+      },
+      "verdict": {
+        "de": "Unter der Sitzfläche wurde ein Meisterstempel gefunden!",
+        "en": "A master's stamp was found under the seat!"
+      },
+      "code": "A019",
+      "img": "assets/images/antiques/antique_louis_xv_armchair.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A019.jpg",
+      "imageStatus": "photo",
+      "appearance": "a Louis XV carved walnut and gilt armchair with curved cabriole legs and original red silk upholstery",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a Louis XV carved walnut and gilt armchair with curved cabriole legs and original red silk upholstery.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "cabinet",
+      "art": "cabinet",
+      "year": 1700,
+      "region": "europe",
+      "category": "furniture",
+      "rarity": 5,
+      "condition": 4,
+      "estimate": 180000,
+      "actual": 365000,
+      "mystery": false,
+      "name": {
+        "de": "Königlicher Intarsienschrank",
+        "en": "Royal Marquetry Cabinet"
+      },
+      "origin": {
+        "de": "Frankreich",
+        "en": "France"
+      },
+      "age": {
+        "de": "ca. 1700",
+        "en": "c. 1700"
+      },
+      "desc": {
+        "de": "Ebenholz, vergoldete Bronze, eingelegtes Schildpatt und Messing – ein Prunkstück für den Palast.",
+        "en": "Ebony, gilt bronze and inlaid tortoiseshell and brass – a showpiece for a palace."
+      },
+      "history": {
+        "de": "Am Hof Ludwigs XIV. sollten Luxusmöbel königliche Macht zeigen. Die Intarsientechnik mit Messing und Schildpatt wurde durch den Ebenisten André-Charles Boulle berühmt.",
+        "en": "At the court of Louis XIV, luxury furniture was meant to display royal power. Brass-and-tortoiseshell marquetry became famous through the cabinetmaker André-Charles Boulle."
+      },
+      "fact": {
+        "de": "Heute ist der Handel mit neuem Schildpatt zum Schutz der Meeresschildkröten verboten.",
+        "en": "Today, trade in new tortoiseshell is banned to protect sea turtles."
+      },
+      "verdict": {
+        "de": "Zeitgenössische Arbeit mit alten Inventarmarken – ein echtes Palaststück!",
+        "en": "Period work with old inventory marks – a true palace piece!"
+      },
+      "code": "A020",
+      "img": "assets/images/antiques/antique_royal_marquetry_cabinet.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A020.jpg",
+      "imageStatus": "photo",
+      "appearance": "a late-17th-century French Boulle-style ebony cabinet with brass and tortoiseshell marquetry and gilt-bronze mounts",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a late-17th-century French Boulle-style ebony cabinet with brass and tortoiseshell marquetry and gilt-bronze mounts.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "portolan",
+      "art": "map",
+      "year": 1550,
+      "region": "europe",
+      "category": "maps",
+      "rarity": 4,
+      "condition": 3,
+      "estimate": 130000,
+      "actual": 315000,
+      "mystery": false,
+      "name": {
+        "de": "Portolan-Seekarte",
+        "en": "Portolan Sea Chart"
+      },
+      "origin": {
+        "de": "Spanien (Mallorca)",
+        "en": "Spain (Majorca)"
+      },
+      "age": {
+        "de": "ca. 1550",
+        "en": "c. 1550"
+      },
+      "desc": {
+        "de": "Von Hand auf Pergament gezeichnet, mit Windrosen und einem Netz aus Navigationslinien.",
+        "en": "Hand-drawn on vellum with compass roses and a web of navigation lines."
+      },
+      "history": {
+        "de": "Portolankarten führten Seeleute über das Mittelmeer. Auf Mallorca gab es im späten Mittelalter eine berühmte Schule von Kartografen.",
+        "en": "Portolan charts guided sailors across the Mediterranean. Majorca was home to a famous school of mapmakers in the late Middle Ages."
+      },
+      "fact": {
+        "de": "Seekarten galten manchmal als Staatsgeheimnis, weil sie wertvolle Handelsrouten zeigten.",
+        "en": "Sea charts were sometimes treated as state secrets because they revealed valuable trade routes."
+      },
+      "verdict": {
+        "de": "Originales Pergament, originale Farben – darum werden sich Kartensammler reißen.",
+        "en": "Original vellum, original colours – map collectors will fight over it."
+      },
+      "code": "A021",
+      "img": "assets/images/antiques/antique_portolan_sea_chart.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A021.jpg",
+      "imageStatus": "photo",
+      "appearance": "a 16th-century hand-drawn portolan sea chart on vellum with compass roses and rhumb lines",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a 16th-century hand-drawn portolan sea chart on vellum with compass roses and rhumb lines.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "globe",
+      "art": "globe",
+      "year": 1790,
+      "region": "europe",
+      "category": "maps",
+      "rarity": 3,
+      "condition": 2,
+      "estimate": 100000,
+      "actual": 120000,
+      "mystery": false,
+      "name": {
+        "de": "Nürnberger Erdglobus",
+        "en": "Nuremberg Terrestrial Globe"
+      },
+      "origin": {
+        "de": "Deutschland (Nürnberg)",
+        "en": "Germany (Nuremberg)"
+      },
+      "age": {
+        "de": "ca. 1790",
+        "en": "c. 1790"
+      },
+      "desc": {
+        "de": "Ein Globus mit Messingmeridian und einer Weltkarte mit teils sehr fantasievollen Küstenlinien.",
+        "en": "A globe with a brass meridian and a world map with some very imaginative coastlines."
+      },
+      "history": {
+        "de": "Nürnberg war ein Zentrum des Globenbaus – dort entstand 1492 Martin Behaims „Erdapfel“, der älteste erhaltene Erdglobus.",
+        "en": "Nuremberg was a centre of globe-making – Martin Behaim's 'Erdapfel', the oldest surviving terrestrial globe, was made there in 1492."
+      },
+      "fact": {
+        "de": "Ältere Karten zeigen Kalifornien manchmal noch als Insel – ein berühmter Kartenfehler.",
+        "en": "Older maps sometimes show California as an island – a famous mapping mistake."
+      },
+      "verdict": {
+        "de": "Echt, aber das Kartenpapier wurde stark restauriert.",
+        "en": "Genuine, but the map paper has been heavily restored."
+      },
+      "code": "A022",
+      "img": "assets/images/antiques/antique_nuremberg_terrestrial_globe.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A022.jpg",
+      "imageStatus": "photo",
+      "appearance": "an 18th-century Nuremberg terrestrial globe in a brass meridian ring on a turned wooden stand",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: an 18th-century Nuremberg terrestrial globe in a brass meridian ring on a turned wooden stand.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "fair"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "bust",
+      "art": "bust",
+      "year": 150,
+      "region": "europe",
+      "category": "sculpture",
+      "rarity": 4,
+      "condition": 4,
+      "estimate": 145000,
+      "actual": 75000,
+      "mystery": true,
+      "name": {
+        "de": "Antike Marmorbüste",
+        "en": "Classical Marble Bust"
+      },
+      "origin": {
+        "de": "Italien (Rom)",
+        "en": "Italy (Rome)"
+      },
+      "age": {
+        "de": "angeblich 2. Jahrhundert n. Chr.",
+        "en": "claimed 2nd century AD"
+      },
+      "desc": {
+        "de": "Ein bärtiger Philosoph aus weißem Marmor mit ruhigem, weisem Blick.",
+        "en": "A bearded philosopher in white marble with a calm, wise expression."
+      },
+      "history": {
+        "de": "Römische Bildhauer kopierten griechische Meisterwerke in großer Zahl. Jahrhunderte später brachten reiche Reisende von ihrer „Grand Tour“ Büsten als Souvenirs mit nach Hause.",
+        "en": "Roman sculptors copied Greek masterpieces in large numbers. Centuries later, wealthy travellers on the 'Grand Tour' brought busts home as souvenirs."
+      },
+      "fact": {
+        "de": "Antike Marmorstatuen waren ursprünglich bunt bemalt – das reine Weiß ist ein späteres Ideal.",
+        "en": "Ancient marble statues were originally brightly painted – the pure white look is a later ideal."
+      },
+      "verdict": {
+        "de": "Eine Grand-Tour-Kopie von etwa 1800 – edel, aber 1.600 Jahre zu jung.",
+        "en": "A Grand Tour copy from around 1800 – classy, but 1,600 years too young."
+      },
+      "code": "A023",
+      "img": "assets/images/antiques/antique_classical_marble_bust.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A023.jpg",
+      "imageStatus": "photo",
+      "appearance": "a classical white marble bust of a bearded philosopher on a marble socle",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a classical white marble bust of a bearded philosopher on a marble socle.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "trap"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "bookofhours",
+      "art": "book:red",
+      "year": 1460,
+      "region": "europe",
+      "category": "books",
+      "rarity": 5,
+      "condition": 3,
+      "estimate": 200000,
+      "actual": 400000,
+      "mystery": false,
+      "name": {
+        "de": "Illuminiertes Stundenbuch",
+        "en": "Illuminated Book of Hours"
+      },
+      "origin": {
+        "de": "Frankreich",
+        "en": "France"
+      },
+      "age": {
+        "de": "ca. 1460",
+        "en": "c. 1460"
+      },
+      "desc": {
+        "de": "Ein handgeschriebenes Gebetbuch mit Blattgold und farbenprächtigen Miniaturen.",
+        "en": "A handwritten prayer book with gold leaf and colourful miniature paintings."
+      },
+      "history": {
+        "de": "Stundenbücher waren der Bestseller des Mittelalters: private Gebetbücher für wohlhabende Laien. Jedes einzelne wurde von Hand abgeschrieben und bemalt.",
+        "en": "Books of hours were the medieval bestseller: personal prayer books for wealthy lay people. Each one was copied and painted by hand."
+      },
+      "fact": {
+        "de": "Mittelalterliche Schreiber kritzelten manchmal Klagen an den Rand – etwa „meine Hand ist müde“.",
+        "en": "Medieval scribes sometimes scribbled complaints in the margins – such as 'my hand is tired'."
+      },
+      "verdict": {
+        "de": "Vollständig mit allen Miniaturen – außergewöhnlich selten!",
+        "en": "Complete with all its miniatures – exceptionally rare!"
+      },
+      "code": "A024",
+      "img": "assets/images/antiques/antique_illuminated_book_of_hours.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A024.jpg",
+      "imageStatus": "photo",
+      "appearance": "a 15th-century illuminated book of hours bound in red leather with gilt tooling and brass clasps",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a 15th-century illuminated book of hours bound in red leather with gilt tooling and brass clasps.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "fairytales",
+      "art": "book:green",
+      "year": 1820,
+      "region": "europe",
+      "category": "books",
+      "rarity": 3,
+      "condition": 3,
+      "estimate": 65000,
+      "actual": 145000,
+      "mystery": false,
+      "name": {
+        "de": "Frühe Märchensammlung",
+        "en": "Early Fairy-Tale Collection"
+      },
+      "origin": {
+        "de": "Deutschland",
+        "en": "Germany"
+      },
+      "age": {
+        "de": "ca. 1820",
+        "en": "c. 1820"
+      },
+      "desc": {
+        "de": "Ledergebundene Bände deutscher Volksmärchen mit frühen Kupferstichen.",
+        "en": "Leather-bound volumes of German folk tales with early engravings."
+      },
+      "history": {
+        "de": "Im frühen 19. Jahrhundert sammelten Gelehrte wie die Brüder Grimm Volksmärchen aus ganz Deutschland. Frühe Ausgaben sind heute begehrte Sammlerstücke.",
+        "en": "In the early 19th century, scholars such as the Brothers Grimm collected folk tales from all over Germany. Early editions are now sought-after collectibles."
+      },
+      "fact": {
+        "de": "Die erste Grimm-Ausgabe von 1812 richtete sich an Gelehrte – spätere Auflagen wurden für Kinder entschärft.",
+        "en": "The first Grimm edition of 1812 was aimed at scholars – later editions were toned down for children."
+      },
+      "verdict": {
+        "de": "Eine frühe Auflage in tollem Zustand – sehr schön!",
+        "en": "An early edition in great condition – very nice!"
+      },
+      "code": "A025",
+      "img": "assets/images/antiques/antique_early_fairy_tale_collection.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A025.jpg",
+      "imageStatus": "photo",
+      "appearance": "leather-bound early-19th-century volumes of German fairy tales with gilt green covers",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: leather-bound early-19th-century volumes of German fairy tales with gilt green covers.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "mantelclock",
+      "art": "clock",
+      "year": 1820,
+      "region": "europe",
+      "category": "timepieces",
+      "rarity": 3,
+      "condition": 3,
+      "estimate": 75000,
+      "actual": 90000,
+      "mystery": false,
+      "name": {
+        "de": "Französische Kaminuhr",
+        "en": "French Gilt Mantel Clock"
+      },
+      "origin": {
+        "de": "Frankreich (Paris)",
+        "en": "France (Paris)"
+      },
+      "age": {
+        "de": "ca. 1820",
+        "en": "c. 1820"
+      },
+      "desc": {
+        "de": "Feuervergoldete Bronze mit reichem Dekor rund um das Zifferblatt.",
+        "en": "Fire-gilded bronze with rich decoration around the dial."
+      },
+      "history": {
+        "de": "In der Empire-Zeit machten Pariser Uhrmacher aus Uhren regelrechte Skulpturen. Die Feuervergoldung verlieh einen tiefen Goldglanz.",
+        "en": "In the Empire period, Paris clockmakers turned clocks into sculptures. Fire-gilding gave them a deep golden shine."
+      },
+      "fact": {
+        "de": "Bei der Feuervergoldung wurde Quecksilber verwendet – extrem gefährlich für die Handwerker.",
+        "en": "Fire-gilding used mercury, which made it extremely dangerous for the craftsmen."
+      },
+      "verdict": {
+        "de": "Echt, aber das Uhrwerk wurde ersetzt – das drückt den Wert.",
+        "en": "Genuine, but the movement was replaced – that hurts the value."
+      },
+      "code": "A026",
+      "img": "assets/images/antiques/antique_french_gilt_mantel_clock.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A026.jpg",
+      "imageStatus": "photo",
+      "appearance": "an Empire-period French fire-gilt bronze mantel clock with white enamel dial",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: an Empire-period French fire-gilt bronze mantel clock with white enamel dial.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "fair"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "cuckoo",
+      "art": "cuckoo",
+      "year": 1880,
+      "region": "europe",
+      "category": "timepieces",
+      "rarity": 2,
+      "condition": 4,
+      "estimate": 55000,
+      "actual": 130000,
+      "mystery": false,
+      "name": {
+        "de": "Schwarzwälder Kuckucksuhr",
+        "en": "Black Forest Cuckoo Clock"
+      },
+      "origin": {
+        "de": "Deutschland (Schwarzwald)",
+        "en": "Germany (Black Forest)"
+      },
+      "age": {
+        "de": "ca. 1880",
+        "en": "c. 1880"
+      },
+      "desc": {
+        "de": "Handgeschnitzte Blätter, ein kleines Häuschen und ein Kuckuck, der noch zu jeder vollen Stunde ruft.",
+        "en": "Hand-carved leaves, a little house and a cuckoo that still calls every hour."
+      },
+      "history": {
+        "de": "Der Schwarzwald wurde im 18. und 19. Jahrhundert für seine Holzuhren berühmt. Uhrenträger schleppten sie auf dem Rücken quer durch Europa.",
+        "en": "The Black Forest became famous for wooden clocks in the 18th and 19th centuries. Clock peddlers carried them on their backs across Europe."
+      },
+      "fact": {
+        "de": "Der Kuckucksruf entsteht durch zwei kleine Blasebälge mit Pfeifen in unterschiedlicher Tonhöhe.",
+        "en": "The cuckoo call is made by two small bellows with pipes tuned to different notes."
+      },
+      "verdict": {
+        "de": "Eine seltene Schnitzerei aus einer bekannten Werkstatt – eine schöne Überraschung!",
+        "en": "A rare carving from a known workshop – a lovely surprise!"
+      },
+      "code": "A027",
+      "img": "assets/images/antiques/antique_black_forest_cuckoo_clock.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A027.jpg",
+      "imageStatus": "photo",
+      "appearance": "a 19th-century Black Forest cuckoo clock with hand-carved leaves, pine-cone weights and a small bird above the dial",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a 19th-century Black Forest cuckoo clock with hand-carved leaves, pine-cone weights and a small bird above the dial.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "amphora",
+      "art": "amphora",
+      "year": -520,
+      "region": "mediterranean",
+      "category": "ceramics",
+      "rarity": 5,
+      "condition": 3,
+      "estimate": 150000,
+      "actual": 310000,
+      "mystery": false,
+      "name": {
+        "de": "Griechische schwarzfigurige Amphora",
+        "en": "Greek Black-Figure Amphora"
+      },
+      "origin": {
+        "de": "Griechenland (Athen)",
+        "en": "Greece (Athens)"
+      },
+      "age": {
+        "de": "ca. 520 v. Chr.",
+        "en": "c. 520 BC"
+      },
+      "desc": {
+        "de": "Schwarze Figuren von Athleten beim Wettlauf auf orangefarbenem Ton.",
+        "en": "Black figures of athletes racing on orange clay."
+      },
+      "history": {
+        "de": "Athen produzierte bemalte Keramik, die im ganzen Mittelmeerraum gehandelt wurde. Mit Olivenöl gefüllte Amphoren waren Siegerpreise bei den Panathenäischen Spielen.",
+        "en": "Athens produced painted pottery that was traded all over the Mediterranean. Amphorae filled with olive oil were prizes at the Panathenaic Games."
+      },
+      "fact": {
+        "de": "Die ersten „Pokale“ für Sportler waren also Krüge voller Olivenöl!",
+        "en": "So the first 'trophies' for athletes were jars full of olive oil!"
+      },
+      "verdict": {
+        "de": "Echt und einem bekannten Maler zuzuordnen – hervorragend!",
+        "en": "Authentic and attributable to a known painter – excellent!"
+      },
+      "code": "A028",
+      "img": "assets/images/antiques/antique_greek_black_figure_amphora.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A028.jpg",
+      "imageStatus": "photo",
+      "appearance": "an ancient Greek black-figure amphora showing running athletes on orange clay",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: an ancient Greek black-figure amphora showing running athletes on orange clay.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "vikinghelmet",
+      "art": "helmet",
+      "year": 950,
+      "region": "europe",
+      "category": "weapons",
+      "rarity": 5,
+      "condition": 4,
+      "estimate": 140000,
+      "actual": 40000,
+      "mystery": true,
+      "name": {
+        "de": "Wikingerhelm mit Hörnern",
+        "en": "Horned Viking Helmet"
+      },
+      "origin": {
+        "de": "Skandinavien",
+        "en": "Scandinavia"
+      },
+      "age": {
+        "de": "angeblich 10. Jahrhundert",
+        "en": "claimed 10th century"
+      },
+      "desc": {
+        "de": "Ein Eisenhelm mit zwei mächtigen Hörnern – der ultimative Kriegerlook.",
+        "en": "An iron helmet with two mighty horns – the ultimate warrior look."
+      },
+      "history": {
+        "de": "Wikinger plünderten und handelten zwischen dem 8. und 11. Jahrhundert von Skandinavien bis ins Mittelmeer. Nur sehr wenige echte Wikingerhelme wurden je gefunden.",
+        "en": "Between the 8th and 11th centuries, Vikings raided and traded from Scandinavia to the Mediterranean. Only very few genuine Viking helmets have ever been found."
+      },
+      "fact": {
+        "de": "Wikingerschiffe hatten so wenig Tiefgang, dass sie weit flussaufwärts segeln konnten.",
+        "en": "Viking ships drew so little water that they could sail far up rivers."
+      },
+      "verdict": {
+        "de": "Eine Opern-Requisite aus dem 19. Jahrhundert! Wikinger trugen im Kampf keine Hörnerhelme – der Mythos stammt von Kostümen für Wagners „Ring“ (1876).",
+        "en": "A 19th-century opera prop! Vikings didn't wear horned helmets in battle – the myth comes from costumes for Wagner's 'Ring' (1876)."
+      },
+      "code": "A029",
+      "img": "assets/images/antiques/antique_horned_viking_helmet.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A029.jpg",
+      "imageStatus": "photo",
+      "appearance": "an iron helmet with two large curved horns in theatrical 19th-century style",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: an iron helmet with two large curved horns in theatrical 19th-century style.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "trap"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "jewelegg",
+      "art": "egg",
+      "year": 1900,
+      "region": "europe",
+      "category": "decorative",
+      "rarity": 5,
+      "condition": 5,
+      "estimate": 250000,
+      "actual": 505000,
+      "mystery": true,
+      "name": {
+        "de": "Juwelenbesetztes Prunkei",
+        "en": "Jewelled Imperial-Style Egg"
+      },
+      "origin": {
+        "de": "Russland (St. Petersburg)",
+        "en": "Russia (St Petersburg)"
+      },
+      "age": {
+        "de": "ca. 1900",
+        "en": "c. 1900"
+      },
+      "desc": {
+        "de": "Guilloché-Emaille, Gold und Edelsteine – und im Inneren verbirgt sich eine kleine Überraschung.",
+        "en": "Guilloché enamel, gold and gemstones – with a tiny surprise hidden inside."
+      },
+      "history": {
+        "de": "Um 1900 schufen Juweliere in St. Petersburg luxuriöse Ostereier für die Zarenfamilie und reiche Kunden – jedes mit einer verborgenen „Überraschung“.",
+        "en": "Around 1900, St Petersburg jewellers created luxurious Easter eggs for the imperial family and wealthy clients – each hiding a 'surprise' inside."
+      },
+      "fact": {
+        "de": "Mehrere der berühmten kaiserlichen Eier gelten bis heute als verschollen.",
+        "en": "Several of the famous imperial eggs are still missing today."
+      },
+      "verdict": {
+        "de": "Aus einer führenden Werkstatt in St. Petersburg – eines der wertvollsten Lose des Abends!",
+        "en": "From a leading St Petersburg workshop – one of the most valuable lots of the night!"
+      },
+      "code": "A030",
+      "img": "assets/images/antiques/antique_jewelled_imperial_style_egg.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A030.jpg",
+      "imageStatus": "photo",
+      "appearance": "a jewelled imperial-style Easter egg in royal-blue guilloché enamel with gold bands, diamonds and a ruby",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a jewelled imperial-style Easter egg in royal-blue guilloché enamel with gold bands, diamonds and a ruby.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "baubles",
+      "art": "bauble",
+      "year": 1870,
+      "region": "europe",
+      "category": "decorative",
+      "rarity": 3,
+      "condition": 3,
+      "estimate": 60000,
+      "actual": 150000,
+      "mystery": false,
+      "name": {
+        "de": "Lauschaer Christbaumschmuck",
+        "en": "Lauscha Glass Christmas Ornaments"
+      },
+      "origin": {
+        "de": "Deutschland (Thüringen)",
+        "en": "Germany (Thuringia)"
+      },
+      "age": {
+        "de": "ca. 1870",
+        "en": "c. 1870"
+      },
+      "desc": {
+        "de": "Eine Schachtel mundgeblasener, versilberter Glaskugeln und Figuren – Vögel, Tropfen und Kugeln.",
+        "en": "A box of hand-blown, silvered glass baubles and figures – birds, drops and spheres."
+      },
+      "history": {
+        "de": "Gläserner Christbaumschmuck soll Mitte des 19. Jahrhunderts im thüringischen Lauscha erfunden worden sein. Bald wurde er in alle Welt exportiert.",
+        "en": "Glass Christmas tree ornaments are said to have been invented in Lauscha, Thuringia, in the mid-1800s. Soon they were exported all over the world."
+      },
+      "fact": {
+        "de": "Die Glasbläser formten die Kugeln vor der Lampe und versilberten sie von innen.",
+        "en": "The glassblowers shaped the baubles at a lamp flame and silvered them from the inside."
+      },
+      "verdict": {
+        "de": "Frühe Figurenstücke – Weihnachtssammler lieben so etwas!",
+        "en": "Early figural pieces – Christmas collectors love these!"
+      },
+      "code": "A031",
+      "img": "assets/images/antiques/antique_lauscha_glass_christmas_ornaments.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A031.jpg",
+      "imageStatus": "photo",
+      "appearance": "a wooden box of antique hand-blown silvered glass Christmas baubles from Lauscha, red, gold and blue, with a glass bird",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a wooden box of antique hand-blown silvered glass Christmas baubles from Lauscha, red, gold and blue, with a glass bird.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "astrolabe",
+      "art": "astrolabe",
+      "year": 1650,
+      "region": "middleeast",
+      "category": "science",
+      "rarity": 4,
+      "condition": 4,
+      "estimate": 125000,
+      "actual": 285000,
+      "mystery": false,
+      "name": {
+        "de": "Persisches Messing-Astrolabium",
+        "en": "Persian Brass Astrolabe"
+      },
+      "origin": {
+        "de": "Iran (Isfahan)",
+        "en": "Iran (Isfahan)"
+      },
+      "age": {
+        "de": "ca. 1650",
+        "en": "c. 1650"
+      },
+      "desc": {
+        "de": "Fein gravierte Messingscheiben mit Sternzeigern – ein Taschencomputer des 17. Jahrhunderts.",
+        "en": "Finely engraved brass plates with star pointers – a pocket computer of the 17th century."
+      },
+      "history": {
+        "de": "Mit einem Astrolabium bestimmte man Uhrzeit, Sternpositionen und die Gebetsrichtung. Isfahan war im 17. Jahrhundert berühmt für seine Instrumentenbauer.",
+        "en": "An astrolabe could tell the time, locate stars and find the direction of prayer. In the 17th century Isfahan was famous for its instrument makers."
+      },
+      "fact": {
+        "de": "Die Grundidee des Astrolabiums stammt aus der griechischen Antike.",
+        "en": "The basic idea of the astrolabe goes back to ancient Greece."
+      },
+      "verdict": {
+        "de": "Signiert von einer bekannten Werkstatt – ein Volltreffer für Wissenschaftssammler!",
+        "en": "Signed by a known workshop – a hit with science collectors!"
+      },
+      "code": "A032",
+      "img": "assets/images/antiques/antique_persian_brass_astrolabe.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A032.jpg",
+      "imageStatus": "photo",
+      "appearance": "a 17th-century Persian brass astrolabe with engraved scales, pierced star map (rete) and alidade",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a 17th-century Persian brass astrolabe with engraved scales, pierced star map (rete) and alidade.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "telescope",
+      "art": "telescope",
+      "year": 1780,
+      "region": "europe",
+      "category": "science",
+      "rarity": 3,
+      "condition": 3,
+      "estimate": 75000,
+      "actual": 85000,
+      "mystery": false,
+      "name": {
+        "de": "Englisches Messing-Teleskop",
+        "en": "English Brass Telescope"
+      },
+      "origin": {
+        "de": "England (London)",
+        "en": "England (London)"
+      },
+      "age": {
+        "de": "ca. 1780",
+        "en": "c. 1780"
+      },
+      "desc": {
+        "de": "Ausziehbares Messingrohr mit Lederbezug auf einem Mahagoni-Dreibein.",
+        "en": "A brass draw-tube telescope with leather grip on a mahogany tripod."
+      },
+      "history": {
+        "de": "Im 18. Jahrhundert war London das Zentrum des Instrumentenbaus. Seeleute, Astronomen und reiche Hobbyforscher kauften dort ihre Fernrohre.",
+        "en": "In the 18th century London was the centre of instrument making. Sailors, astronomers and wealthy amateurs bought their telescopes there."
+      },
+      "fact": {
+        "de": "Wilhelm Herschel, ein Musiker aus Hannover, entdeckte 1781 in England mit einem selbstgebauten Teleskop den Uranus.",
+        "en": "William Herschel, a musician from Hanover, discovered Uranus in England in 1781 with a telescope he built himself."
+      },
+      "verdict": {
+        "de": "Echt, aber eine Linse wurde ersetzt – das kostet.",
+        "en": "Genuine, but one lens has been replaced – that costs."
+      },
+      "code": "A033",
+      "img": "assets/images/antiques/antique_english_brass_telescope.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A033.jpg",
+      "imageStatus": "photo",
+      "appearance": "an 18th-century English brass draw-tube telescope with leather grip on a mahogany tripod",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: an 18th-century English brass draw-tube telescope with leather grip on a mahogany tripod.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "fair"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "icon",
+      "art": "icon",
+      "year": 1750,
+      "region": "europe",
+      "category": "religious",
+      "rarity": 4,
+      "condition": 3,
+      "estimate": 95000,
+      "actual": 220000,
+      "mystery": false,
+      "name": {
+        "de": "Russische Ikone mit Goldgrund",
+        "en": "Russian Gold-Ground Icon"
+      },
+      "origin": {
+        "de": "Russland",
+        "en": "Russia"
+      },
+      "age": {
+        "de": "ca. 1750",
+        "en": "c. 1750"
+      },
+      "desc": {
+        "de": "Tempera und Blattgold auf Holz – mit leuchtendem Rot und tiefem Blau.",
+        "en": "Tempera and gold leaf on wood – with glowing reds and deep blues."
+      },
+      "history": {
+        "de": "Ikonen sind in der orthodoxen Kirche keine bloßen Bilder, sondern verehrte Andachtsobjekte. Die Maler folgten strengen, über Jahrhunderte überlieferten Vorlagen.",
+        "en": "In the Orthodox Church, icons are not mere pictures but venerated objects of devotion. Painters followed strict models handed down over centuries."
+      },
+      "fact": {
+        "de": "Ikonen werden traditionell „geschrieben“, nicht „gemalt“.",
+        "en": "Icons are traditionally said to be “written”, not “painted”."
+      },
+      "verdict": {
+        "de": "Echte Arbeit aus dem 18. Jahrhundert mit originalem Goldgrund.",
+        "en": "Genuine 18th-century work with its original gold ground."
+      },
+      "code": "A034",
+      "img": "assets/images/antiques/antique_russian_gold_ground_icon.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A034.jpg",
+      "imageStatus": "photo",
+      "appearance": "an 18th-century Russian Orthodox icon in tempera and gold leaf on a wooden panel",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: an 18th-century Russian Orthodox icon in tempera and gold leaf on a wooden panel.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "tankard",
+      "art": "tankard",
+      "year": 1680,
+      "region": "europe",
+      "category": "silver",
+      "rarity": 4,
+      "condition": 4,
+      "estimate": 100000,
+      "actual": 230000,
+      "mystery": false,
+      "name": {
+        "de": "Augsburger Silberhumpen",
+        "en": "Augsburg Silver Tankard"
+      },
+      "origin": {
+        "de": "Deutschland (Augsburg)",
+        "en": "Germany (Augsburg)"
+      },
+      "age": {
+        "de": "ca. 1680",
+        "en": "c. 1680"
+      },
+      "desc": {
+        "de": "Getriebenes Silber mit vergoldeten Bändern und Klappdeckel.",
+        "en": "Embossed silver with gilded bands and a hinged lid."
+      },
+      "history": {
+        "de": "Augsburg und Nürnberg waren im 17. Jahrhundert Europas führende Silberstädte. Ihre Goldschmiede belieferten Fürstenhöfe von Schweden bis Russland.",
+        "en": "In the 17th century Augsburg and Nuremberg were Europe’s leading silver cities, supplying royal courts from Sweden to Russia."
+      },
+      "fact": {
+        "de": "Die Augsburger Beschaumarke – ein Pinienzapfen – garantierte den Silbergehalt.",
+        "en": "Augsburg’s hallmark – a pine cone – guaranteed the silver content."
+      },
+      "verdict": {
+        "de": "Mit Augsburger Beschau- und Meistermarke – erstklassig!",
+        "en": "With the Augsburg town mark and a maker’s mark – first-rate!"
+      },
+      "code": "A035",
+      "img": "assets/images/antiques/antique_augsburg_silver_tankard.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A035.jpg",
+      "imageStatus": "photo",
+      "appearance": "a late-17th-century Augsburg embossed silver tankard with parcel-gilt bands and hinged lid",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a late-17th-century Augsburg embossed silver tankard with parcel-gilt bands and hinged lid.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "tanagra",
+      "art": "tanagra",
+      "year": -330,
+      "region": "mediterranean",
+      "category": "sculpture",
+      "rarity": 4,
+      "condition": 3,
+      "estimate": 90000,
+      "actual": 40000,
+      "mystery": true,
+      "name": {
+        "de": "Griechische Tanagra-Figur",
+        "en": "Greek Tanagra Figurine"
+      },
+      "origin": {
+        "de": "Griechenland (Böotien)",
+        "en": "Greece (Boeotia)"
+      },
+      "age": {
+        "de": "angeblich ca. 330 v. Chr.",
+        "en": "claimed c. 330 BC"
+      },
+      "desc": {
+        "de": "Eine elegante Dame im Faltengewand aus Terrakotta, mit Resten von Bemalung.",
+        "en": "An elegant draped lady in terracotta, with traces of paint."
+      },
+      "history": {
+        "de": "Ab dem 4. Jahrhundert v. Chr. stellten griechische Werkstätten zierliche Terrakottafiguren von Alltagsmenschen her. Benannt sind sie nach Tanagra in Böotien, wo im 19. Jahrhundert viele gefunden wurden.",
+        "en": "From the 4th century BC, Greek workshops made delicate terracotta figures of everyday people. They are named after Tanagra in Boeotia, where many were found in the 19th century."
+      },
+      "fact": {
+        "de": "Nach den Funden wurden Tanagra-Figuren so beliebt, dass Fälscher sie massenhaft nachahmten.",
+        "en": "After the finds, Tanagra figures became so popular that forgers copied them in large numbers."
+      },
+      "verdict": {
+        "de": "Eine Fälschung aus dem 19. Jahrhundert – ein Opfer der Tanagra-Mode.",
+        "en": "A 19th-century forgery – a victim of the Tanagra craze."
+      },
+      "code": "A036",
+      "img": "assets/images/antiques/antique_greek_tanagra_figurine.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A036.jpg",
+      "imageStatus": "photo",
+      "appearance": "a small Greek terracotta Tanagra figurine of a draped woman with traces of paint, on a wooden base",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a small Greek terracotta Tanagra figurine of a draped woman with traces of paint, on a wooden base.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "trap"
+    },
+    {
+      "collection": "antique",
+      "prov": "fictional",
+      "legend": "",
+      "id": "buddha",
+      "art": "buddha",
+      "year": 1700,
+      "region": "asia",
+      "category": "religious",
+      "rarity": 4,
+      "condition": 4,
+      "estimate": 120000,
+      "actual": 245000,
+      "mystery": false,
+      "name": {
+        "de": "Vergoldeter Bronze-Buddha",
+        "en": "Gilt-Bronze Buddha"
+      },
+      "origin": {
+        "de": "Tibet / Nepal",
+        "en": "Tibet / Nepal"
+      },
+      "age": {
+        "de": "ca. 1700",
+        "en": "c. 1700"
+      },
+      "desc": {
+        "de": "Sitzender Buddha im Lotussitz, feuervergoldet, mit ruhigem, nach innen gekehrtem Blick.",
+        "en": "A seated Buddha in the lotus position, fire-gilt, with a calm, inward gaze."
+      },
+      "history": {
+        "de": "Im Himalaya schufen Bronzegießer über Jahrhunderte Figuren für Klöster und Hausaltäre. Viele Werkstätten im Kathmandu-Tal belieferten auch Tibet.",
+        "en": "For centuries, bronze casters in the Himalayas made figures for monasteries and household shrines. Many workshops in the Kathmandu Valley also supplied Tibet."
+      },
+      "fact": {
+        "de": "Die Handhaltung – die Mudra – verrät, welchen Moment aus Buddhas Leben die Figur zeigt.",
+        "en": "The hand gesture – the mudra – tells you which moment of the Buddha’s life the figure shows."
+      },
+      "verdict": {
+        "de": "Hochwertiger Guss mit erhaltener Vergoldung – sehr gefragt!",
+        "en": "A fine casting with its gilding intact – in high demand!"
+      },
+      "code": "A037",
+      "img": "assets/images/antiques/antique_gilt_bronze_buddha.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_A037.jpg",
+      "imageStatus": "photo",
+      "appearance": "an 18th-century Himalayan gilt-bronze seated Buddha in lotus position on a lotus base",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: an 18th-century Himalayan gilt-bronze seated Buddha in lotus position on a lotus base.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "inspired",
+      "legend": "Lionel Messi",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_messi",
+      "art": "jersey:barca:MESSI:10:frame",
+      "year": 2009,
+      "rarity": 4,
+      "condition": 5,
+      "estimate": 285000,
+      "actual": 645000,
+      "name": {
+        "de": "Messi-Trikot im Barcelona-Stil, gerahmt",
+        "en": "Framed Barcelona-Style Messi Shirt"
+      },
+      "origin": {
+        "de": "Spanien (Barcelona)",
+        "en": "Spain (Barcelona)"
+      },
+      "age": {
+        "de": "Design ca. 2009",
+        "en": "design c. 2009"
+      },
+      "desc": {
+        "de": "Blau-granatrote Streifen, die Nummer 10 und eine edle Schattenbox – das Herzstück jeder Fan-Sammlung.",
+        "en": "Blaugrana stripes, the number 10 and a premium shadow-box frame – the centrepiece of any fan collection."
+      },
+      "history": {
+        "de": "Lionel Messi kam mit 13 Jahren zum FC Barcelona und wurde dort zum Rekordtorschützen des Vereins. Mit acht Ballon-d’Or-Siegen ist er der meistausgezeichnete Spieler aller Zeiten, 2022 wurde er mit Argentinien Weltmeister.",
+        "en": "Lionel Messi joined FC Barcelona at 13 and became the club’s all-time top scorer. With eight Ballon d’Or awards he is the most decorated player ever, and in 2022 he won the World Cup with Argentina."
+      },
+      "fact": {
+        "de": "Messis erster Vertrag mit Barcelona soll im Jahr 2000 auf einer Papierserviette festgehalten worden sein.",
+        "en": "Messi’s first agreement with Barcelona is famously said to have been written on a paper napkin in 2000."
+      },
+      "verdict": {
+        "de": "Limitierte, nummerierte Display-Edition – Sammler reißen sich darum!",
+        "en": "A limited, numbered display edition – collectors are fighting over it!"
+      },
+      "code": "F001",
+      "img": "assets/images/football/football_framed_barcelona_style_messi_shirt.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F001.jpg",
+      "imageStatus": "photo",
+      "appearance": "a generic fan-style football shirt in vertical blue and garnet stripes with “MESSI” and number 10 on the back, in a dark shadow-box frame",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a generic fan-style football shirt in vertical blue and garnet stripes with “MESSI” and number 10 on the back, in a dark shadow-box frame. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "inspired",
+      "legend": "Cristiano Ronaldo",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_cr7",
+      "art": "jersey:united:RONALDO:7:frame",
+      "year": 2008,
+      "rarity": 3,
+      "condition": 4,
+      "estimate": 260000,
+      "actual": 330000,
+      "name": {
+        "de": "Ronaldo-Trikot im Manchester-Stil, gerahmt",
+        "en": "Framed Manchester-Style Ronaldo Shirt"
+      },
+      "origin": {
+        "de": "England (Manchester)",
+        "en": "England (Manchester)"
+      },
+      "age": {
+        "de": "Design ca. 2008",
+        "en": "design c. 2008"
+      },
+      "desc": {
+        "de": "Das rote Trikot mit der legendären Nummer 7 – im Rahmen mit Messingschild.",
+        "en": "The red shirt with the legendary number 7 – framed with a brass plaque."
+      },
+      "history": {
+        "de": "Cristiano Ronaldo wechselte 2003 mit 18 Jahren von Sporting Lissabon nach Manchester. Dort gewann er 2008 die Champions League und seinen ersten Ballon d’Or.",
+        "en": "Cristiano Ronaldo moved from Sporting Lisbon to Manchester in 2003, aged 18. There he won the 2008 Champions League and his first Ballon d’Or."
+      },
+      "fact": {
+        "de": "Die Nummer 7 in Manchester trugen vor ihm bereits Legenden wie George Best, Eric Cantona und David Beckham.",
+        "en": "Before him, Manchester’s number 7 had been worn by legends such as George Best, Eric Cantona and David Beckham."
+      },
+      "verdict": {
+        "de": "Schön, aber eine spätere Neuauflage des Designs – kein Original aus der Zeit.",
+        "en": "Nice, but a later reissue of the design – not a period piece."
+      },
+      "code": "F002",
+      "img": "assets/images/football/football_framed_manchester_style_ronaldo_shirt.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F002.jpg",
+      "imageStatus": "photo",
+      "appearance": "a generic fan-style red football shirt with “RONALDO” and number 7 on the back, in a dark shadow-box frame",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a generic fan-style red football shirt with “RONALDO” and number 7 on the back, in a dark shadow-box frame. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "fair"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "americas",
+      "prov": "inspired",
+      "legend": "Diego Maradona",
+      "enabled": true,
+      "image": null,
+      "mystery": true,
+      "id": "fb_maradona",
+      "art": "jersey:argentina:MARADONA:10:hanger",
+      "year": 1986,
+      "rarity": 4,
+      "condition": 3,
+      "estimate": 315000,
+      "actual": 715000,
+      "name": {
+        "de": "Trikot im Argentinien-Stil von 1986 – „Maradona 10“",
+        "en": "1986 Argentina-Style Shirt – “Maradona 10”"
+      },
+      "origin": {
+        "de": "Argentinien",
+        "en": "Argentina"
+      },
+      "age": {
+        "de": "Design 1986",
+        "en": "design 1986"
+      },
+      "desc": {
+        "de": "Hellblau-weiße Streifen und die berühmteste Nummer 10 der WM 1986.",
+        "en": "Sky-blue and white stripes and the most famous number 10 of the 1986 World Cup."
+      },
+      "history": {
+        "de": "Diego Maradona führte Argentinien 1986 in Mexiko zum WM-Titel. Im Viertelfinale gegen England erzielte er innerhalb von vier Minuten das „Hand Gottes“-Tor und das „Tor des Jahrhunderts“.",
+        "en": "Diego Maradona led Argentina to the 1986 World Cup title in Mexico. In the quarter-final against England he scored both the “Hand of God” goal and the “Goal of the Century” within four minutes."
+      },
+      "fact": {
+        "de": "Im Finale 1986 besiegte Argentinien die Bundesrepublik Deutschland mit 3:2.",
+        "en": "In the 1986 final, Argentina beat West Germany 3–2."
+      },
+      "verdict": {
+        "de": "Ein besonders früher Nachdruck des 86er-Designs – sehr gesucht!",
+        "en": "An especially early reproduction of the ’86 design – highly sought-after!"
+      },
+      "code": "F003",
+      "img": "assets/images/football/football_1986_argentina_style_shirt_maradona_10.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F003.jpg",
+      "imageStatus": "photo",
+      "appearance": "a generic fan-style sky-blue and white striped football shirt with “MARADONA” and number 10 on the back, on a wooden hanger",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a generic fan-style sky-blue and white striped football shirt with “MARADONA” and number 10 on the back, on a wooden hanger. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "americas",
+      "prov": "inspired",
+      "legend": "Pelé",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_pele",
+      "art": "jersey:brazil:PELÉ:10:frame",
+      "year": 1970,
+      "rarity": 5,
+      "condition": 4,
+      "estimate": 350000,
+      "actual": 765000,
+      "name": {
+        "de": "Gerahmtes Brasilien-Trikot – „Pelé 10“",
+        "en": "Framed Brazil Shirt – “Pelé 10”"
+      },
+      "origin": {
+        "de": "Brasilien",
+        "en": "Brazil"
+      },
+      "age": {
+        "de": "Design 1970",
+        "en": "design 1970"
+      },
+      "desc": {
+        "de": "Das ikonische Gelb mit grünen Bündchen – die Farben der Seleção in ihrer goldenen Ära.",
+        "en": "The iconic yellow with green trim – the colours of the Seleção in its golden era."
+      },
+      "history": {
+        "de": "Pelé ist der einzige Spieler, der dreimal Weltmeister wurde: 1958, 1962 und 1970. Schon mit 17 Jahren traf er 1958 im WM-Finale gegen Schweden doppelt.",
+        "en": "Pelé is the only player to have won the World Cup three times: 1958, 1962 and 1970. Aged just 17, he scored twice in the 1958 final against Sweden."
+      },
+      "fact": {
+        "de": "Brasilien spielte bis 1950 in Weiß. Das gelbe Trikot entstand Anfang der 1950er-Jahre aus einem Zeitungswettbewerb.",
+        "en": "Brazil played in white until 1950. The yellow shirt was born from a newspaper design competition in the early 1950s."
+      },
+      "verdict": {
+        "de": "Museumsreife Präsentation einer frühen, sehr seltenen Fan-Edition – ein Volltreffer!",
+        "en": "A museum-grade presentation of an early, very rare fan edition – a direct hit!"
+      },
+      "code": "F004",
+      "img": "assets/images/football/football_framed_brazil_shirt_pele_10.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F004.jpg",
+      "imageStatus": "photo",
+      "appearance": "a generic fan-style yellow football shirt with green trim, “PELÉ” and number 10 on the back, in a shadow-box frame",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a generic fan-style yellow football shirt with green trim, “PELÉ” and number 10 on the back, in a shadow-box frame. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "inspired",
+      "legend": "Johan Cruyff",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_cruyff",
+      "art": "jersey:netherlands:CRUYFF:14:hanger",
+      "year": 1974,
+      "rarity": 4,
+      "condition": 4,
+      "estimate": 180000,
+      "actual": 375000,
+      "name": {
+        "de": "Oranje-Trikot im Stil von 1974 – „Cruyff 14“",
+        "en": "1974 Oranje-Style Shirt – “Cruyff 14”"
+      },
+      "origin": {
+        "de": "Niederlande",
+        "en": "Netherlands"
+      },
+      "age": {
+        "de": "Design 1974",
+        "en": "design 1974"
+      },
+      "desc": {
+        "de": "Leuchtendes Orange und die ungewöhnliche Nummer 14 – das Symbol des „totaal voetbal“.",
+        "en": "Bright orange and the unusual number 14 – the symbol of “total football”."
+      },
+      "history": {
+        "de": "Johan Cruyff gewann mit Ajax Amsterdam dreimal in Folge den Europapokal der Landesmeister (1971–1973) und dreimal den Ballon d’Or. Er prägte den „totalen Fußball“, später auch als Trainer in Barcelona.",
+        "en": "Johan Cruyff won three consecutive European Cups with Ajax (1971–1973) and three Ballon d’Or awards. He embodied “total football” – and later shaped Barcelona as a coach."
+      },
+      "fact": {
+        "de": "Den berühmten „Cruyff-Turn“ zeigte er erstmals bei der WM 1974 gegen Schweden.",
+        "en": "He first showed the world the famous “Cruyff turn” at the 1974 World Cup against Sweden."
+      },
+      "verdict": {
+        "de": "Seltene Kleinserie in Top-Zustand – Oranje-Fans sind begeistert.",
+        "en": "A rare small batch in top condition – Oranje fans are delighted."
+      },
+      "code": "F005",
+      "img": "assets/images/football/football_1974_oranje_style_shirt_cruyff_14.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F005.jpg",
+      "imageStatus": "photo",
+      "appearance": "a generic fan-style orange football shirt with “CRUYFF” and number 14 on the back, on a hanger",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a generic fan-style orange football shirt with “CRUYFF” and number 14 on the back, on a hanger. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "inspired",
+      "legend": "Franz Beckenbauer",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_beckenbauer",
+      "art": "jersey:bayern:BECKENBAUER:5:frame",
+      "year": 1974,
+      "rarity": 4,
+      "condition": 4,
+      "estimate": 210000,
+      "actual": 470000,
+      "name": {
+        "de": "Rotes Retro-Trikot – „Beckenbauer 5“",
+        "en": "Red Retro Shirt – “Beckenbauer 5”"
+      },
+      "origin": {
+        "de": "Deutschland (München)",
+        "en": "Germany (Munich)"
+      },
+      "age": {
+        "de": "Design ca. 1974",
+        "en": "design c. 1974"
+      },
+      "desc": {
+        "de": "Klassisches Rot mit weißem Kragen – eine Hommage an den „Kaiser“ und Münchens goldene 70er.",
+        "en": "Classic red with a white collar – a tribute to “Der Kaiser” and Munich’s golden 1970s."
+      },
+      "history": {
+        "de": "Franz Beckenbauer gewann mit dem FC Bayern dreimal in Folge den Europapokal der Landesmeister (1974–1976) und wurde 1974 als Kapitän Weltmeister. 1990 holte er den Titel auch als Teamchef.",
+        "en": "Franz Beckenbauer won three consecutive European Cups with Bayern Munich (1974–1976) and lifted the 1974 World Cup as captain. In 1990 he won it again as head coach."
+      },
+      "fact": {
+        "de": "Beckenbauer machte die Rolle des offensiven Liberos weltberühmt.",
+        "en": "Beckenbauer made the role of the attacking sweeper (libero) famous worldwide."
+      },
+      "verdict": {
+        "de": "Liebevoll gefertigte Retro-Edition in perfektem Zustand – der Kaiser zahlt sich aus!",
+        "en": "A lovingly made retro edition in perfect condition – the Kaiser pays off!"
+      },
+      "code": "F006",
+      "img": "assets/images/football/football_red_retro_shirt_beckenbauer_5.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F006.jpg",
+      "imageStatus": "photo",
+      "appearance": "a generic fan-style red retro football shirt with white collar, “BECKENBAUER” and number 5, in a shadow-box frame",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a generic fan-style red retro football shirt with white collar, “BECKENBAUER” and number 5, in a shadow-box frame. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "inspired",
+      "legend": "Zinédine Zidane",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_zidane",
+      "art": "jersey:madrid:ZIDANE:5:hanger",
+      "year": 2002,
+      "rarity": 3,
+      "condition": 4,
+      "estimate": 230000,
+      "actual": 225000,
+      "name": {
+        "de": "Weißes Trikot im Madrid-Stil – „Zidane 5“",
+        "en": "White Madrid-Style Shirt – “Zidane 5”"
+      },
+      "origin": {
+        "de": "Spanien (Madrid)",
+        "en": "Spain (Madrid)"
+      },
+      "age": {
+        "de": "Design ca. 2002",
+        "en": "design c. 2002"
+      },
+      "desc": {
+        "de": "Strahlendes Weiß mit goldenen Akzenten – erinnert an einen der schönsten Volleyschüsse der Geschichte.",
+        "en": "Brilliant white with gold accents – a reminder of one of the most beautiful volleys in history."
+      },
+      "history": {
+        "de": "Zinédine Zidane köpfte Frankreich 1998 mit zwei Toren im Finale gegen Brasilien zum WM-Titel. 2002 entschied er das Champions-League-Finale in Glasgow mit einem legendären Volleyschuss.",
+        "en": "Zinédine Zidane headed France to the 1998 World Cup with two goals in the final against Brazil. In 2002 he won the Champions League final in Glasgow with a legendary volley."
+      },
+      "fact": {
+        "de": "Der berühmte Volley von 2002 fiel gegen eine deutsche Mannschaft: Bayer 04 Leverkusen.",
+        "en": "The famous 2002 volley came against a German side: Bayer 04 Leverkusen."
+      },
+      "verdict": {
+        "de": "Leider ein Massenprodukt – davon gibt es Zehntausende.",
+        "en": "Sadly a mass-market product – there are tens of thousands of these."
+      },
+      "code": "F007",
+      "img": "assets/images/football/football_white_madrid_style_shirt_zidane_5.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F007.jpg",
+      "imageStatus": "photo",
+      "appearance": "a generic fan-style white football shirt with gold trim, “ZIDANE” and number 5, on a hanger",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a generic fan-style white football shirt with gold trim, “ZIDANE” and number 5, on a hanger. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "fair"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "inspired",
+      "legend": "Ronaldinho",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_ronaldinho",
+      "art": "jersey:barca:RONALDINHO:10:hanger",
+      "year": 2005,
+      "rarity": 3,
+      "condition": 5,
+      "estimate": 160000,
+      "actual": 375000,
+      "name": {
+        "de": "Barcelona-Stil-Trikot – „Ronaldinho 10“",
+        "en": "Barcelona-Style Shirt – “Ronaldinho 10”"
+      },
+      "origin": {
+        "de": "Spanien (Barcelona)",
+        "en": "Spain (Barcelona)"
+      },
+      "age": {
+        "de": "Design ca. 2005",
+        "en": "design c. 2005"
+      },
+      "desc": {
+        "de": "Die Nummer 10 des Mannes, der Fußball mit einem Lächeln spielte.",
+        "en": "The number 10 of the man who played football with a smile."
+      },
+      "history": {
+        "de": "Ronaldinho gewann 2005 den Ballon d’Or und 2006 mit Barcelona die Champions League. Im November 2005 applaudierten ihm nach zwei Toren sogar die gegnerischen Fans im Bernabéu.",
+        "en": "Ronaldinho won the 2005 Ballon d’Or and the 2006 Champions League with Barcelona. In November 2005, after he scored twice, even the rival fans at the Bernabéu gave him a standing ovation."
+      },
+      "fact": {
+        "de": "Mit Brasilien wurde Ronaldinho 2002 Weltmeister.",
+        "en": "Ronaldinho won the 2002 World Cup with Brazil."
+      },
+      "verdict": {
+        "de": "Ungetragen, mit Originaletikett – ein echtes Schnäppchen!",
+        "en": "Unworn, with original tags – a real bargain!"
+      },
+      "code": "F008",
+      "img": "assets/images/football/football_barcelona_style_shirt_ronaldinho_10.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F008.jpg",
+      "imageStatus": "photo",
+      "appearance": "a generic fan-style blue and garnet striped football shirt with “RONALDINHO” and number 10, on a hanger",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a generic fan-style blue and garnet striped football shirt with “RONALDINHO” and number 10, on a hanger. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "inspired",
+      "legend": "David Beckham",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_beckham",
+      "art": "boots:modern",
+      "year": 1999,
+      "rarity": 3,
+      "condition": 4,
+      "estimate": 190000,
+      "actual": 175000,
+      "name": {
+        "de": "Fußballschuhe in der Vitrine – „Beckham 7“",
+        "en": "Display-Case Boots – “Beckham 7”"
+      },
+      "origin": {
+        "de": "England (Manchester)",
+        "en": "England (Manchester)"
+      },
+      "age": {
+        "de": "Design ca. 1999",
+        "en": "design c. 1999"
+      },
+      "desc": {
+        "de": "Ein Paar schwarzer Schuhe mit goldener „7“ unter Glas – Hommage an die Freistoß-Ikone.",
+        "en": "A pair of black boots with a golden “7” under glass – a tribute to the free-kick icon."
+      },
+      "history": {
+        "de": "David Beckham gewann 1999 mit Manchester das Triple aus Meisterschaft, Pokal und Champions League. Berühmt wurde er schon 1996 mit einem Tor von der Mittellinie gegen Wimbledon.",
+        "en": "David Beckham won the 1999 treble of league, cup and Champions League with Manchester. He had already become famous in 1996 with a goal from the halfway line against Wimbledon."
+      },
+      "fact": {
+        "de": "Beckham ließ sich später die Namen seiner Kinder in seine Schuhe sticken.",
+        "en": "Beckham later had his children’s names stitched into his boots."
+      },
+      "verdict": {
+        "de": "Dekorative Fan-Vitrine aus neuerer Produktion – weniger wert als gedacht.",
+        "en": "A decorative fan display case of recent make – worth less than hoped."
+      },
+      "code": "F009",
+      "img": "assets/images/football/football_display_case_boots_beckham_7.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F009.jpg",
+      "imageStatus": "photo",
+      "appearance": "a pair of black football boots with a gold number 7 in a glass display case",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a pair of black football boots with a gold number 7 in a glass display case. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "fair"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "asia",
+      "prov": "inspired",
+      "legend": "Ronaldo Nazário",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_r9",
+      "art": "photo:r9",
+      "year": 2002,
+      "rarity": 3,
+      "condition": 5,
+      "estimate": 220000,
+      "actual": 485000,
+      "name": {
+        "de": "Gerahmter Fotodruck „Yokohama 2002“ – Ronaldo 9",
+        "en": "Framed Photo Print “Yokohama 2002” – Ronaldo 9"
+      },
+      "origin": {
+        "de": "Japan (Yokohama)",
+        "en": "Japan (Yokohama)"
+      },
+      "age": {
+        "de": "2002 (späterer Kunstdruck)",
+        "en": "2002 (later art print)"
+      },
+      "desc": {
+        "de": "Jubelpose in Gelb vor voller Tribüne – ein Moment, den deutsche Fans eher verdrängen.",
+        "en": "A celebration in yellow before a packed stand – a moment German fans would rather forget."
+      },
+      "history": {
+        "de": "Ronaldo Nazário wurde 2002 mit acht Treffern WM-Torschützenkönig. Im Finale von Yokohama schoss er beide Tore beim 2:0 gegen Deutschland.",
+        "en": "Ronaldo Nazário was top scorer at the 2002 World Cup with eight goals. In the final in Yokohama he scored both goals in Brazil’s 2–0 win over Germany."
+      },
+      "fact": {
+        "de": "„O Fenômeno“ gewann den Ballon d’Or 1997 und 2002.",
+        "en": "“O Fenômeno” won the Ballon d’Or in 1997 and 2002."
+      },
+      "verdict": {
+        "de": "Limitierte Galerie-Auflage von nur 50 Stück – sehr gefragt.",
+        "en": "A limited gallery run of only 50 prints – in high demand."
+      },
+      "code": "F010",
+      "img": "assets/images/football/football_framed_photo_print_yokohama_2002_ronaldo_9.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F010.jpg",
+      "imageStatus": "photo",
+      "appearance": "a framed photographic art print of a footballer in a yellow shirt with number 9 celebrating with raised arms, year “2002” on the mount (no recognisable face)",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a framed photographic art print of a footballer in a yellow shirt with number 9 celebrating with raised arms, year “2002” on the mount (no recognisable face). No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "style",
+      "legend": "",
+      "enabled": true,
+      "image": null,
+      "mystery": true,
+      "id": "fb_wm54",
+      "art": "ball:wm54",
+      "year": 1954,
+      "rarity": 5,
+      "condition": 3,
+      "estimate": 170000,
+      "actual": 415000,
+      "name": {
+        "de": "Lederball im Stil des „Wunders von Bern“",
+        "en": "Leather Ball in the Style of the “Miracle of Bern”"
+      },
+      "origin": {
+        "de": "Schweiz (Bern)",
+        "en": "Switzerland (Bern)"
+      },
+      "age": {
+        "de": "Stil 1954",
+        "en": "style 1954"
+      },
+      "desc": {
+        "de": "Schweres, geschnürtes Leder mit Gebrauchsspuren – genau so sah der Ball von 1954 aus.",
+        "en": "Heavy laced leather with signs of use – exactly what the 1954 ball looked like."
+      },
+      "history": {
+        "de": "Am 4. Juli 1954 besiegte die Bundesrepublik Deutschland im Berner Wankdorfstadion den großen Favoriten Ungarn mit 3:2. Helmut Rahn erzielte das Siegtor – das „Wunder von Bern“.",
+        "en": "On 4 July 1954, West Germany beat the overwhelming favourites Hungary 3–2 at Bern’s Wankdorf Stadium. Helmut Rahn scored the winner – the “Miracle of Bern”."
+      },
+      "fact": {
+        "de": "Der Legende nach halfen Schraubstollen von Adi Dassler den Deutschen auf dem regennassen Rasen.",
+        "en": "According to legend, Adi Dassler’s screw-in studs helped the Germans on the rain-soaked pitch."
+      },
+      "verdict": {
+        "de": "Echtes Leder aus den 1950ern – das deutsche Herz schlägt höher!",
+        "en": "Genuine 1950s leather – German hearts beat faster!"
+      },
+      "code": "F011",
+      "img": "assets/images/football/football_leather_ball_in_the_style_of_the_miracle_of_bern.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F011.jpg",
+      "imageStatus": "photo",
+      "appearance": "a 1950s brown laced leather football with visible wear on a small wooden stand",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a 1950s brown laced leather football with visible wear on a small wooden stand. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "americas",
+      "prov": "style",
+      "legend": "",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_telstar",
+      "art": "ball:telstar",
+      "year": 1970,
+      "rarity": 3,
+      "condition": 4,
+      "estimate": 140000,
+      "actual": 295000,
+      "name": {
+        "de": "Schwarz-weißer WM-Ball im Stil von 1970",
+        "en": "1970-Style Black-and-White World Cup Ball"
+      },
+      "origin": {
+        "de": "Mexiko",
+        "en": "Mexico"
+      },
+      "age": {
+        "de": "Stil 1970",
+        "en": "style 1970"
+      },
+      "desc": {
+        "de": "32 Felder in Schwarz und Weiß – das Ballmuster, das die ganze Welt kennt.",
+        "en": "32 panels in black and white – the ball pattern the whole world knows."
+      },
+      "history": {
+        "de": "Bei der WM 1970 in Mexiko kam erstmals ein WM-Ball mit schwarzen und weißen Feldern zum Einsatz. Er sollte auf Schwarz-Weiß-Fernsehern besser zu sehen sein.",
+        "en": "The 1970 World Cup in Mexico introduced the first World Cup ball with black and white panels – designed to be easier to see on black-and-white TV."
+      },
+      "fact": {
+        "de": "Die Form aus 12 Fünfecken und 20 Sechsecken heißt „Ikosaederstumpf“.",
+        "en": "The shape made of 12 pentagons and 20 hexagons is called a truncated icosahedron."
+      },
+      "verdict": {
+        "de": "Ein gut erhaltener Ball aus den 1970ern – solide Wertsteigerung.",
+        "en": "A well-preserved ball from the 1970s – a solid gain."
+      },
+      "code": "F012",
+      "img": "assets/images/football/football_1970_style_black_and_white_world_cup_ball.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F012.jpg",
+      "imageStatus": "photo",
+      "appearance": "a classic 1970-style 32-panel black-and-white leather football on a stand",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a classic 1970-style 32-panel black-and-white leather football on a stand. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "style",
+      "legend": "",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_starball",
+      "art": "ball:star",
+      "year": 2005,
+      "rarity": 2,
+      "condition": 5,
+      "estimate": 115000,
+      "actual": 70000,
+      "name": {
+        "de": "Spielball im Sternen-Design der Königsklasse",
+        "en": "Star-Design Match Ball of Europe’s Elite Cup"
+      },
+      "origin": {
+        "de": "Europa",
+        "en": "Europe"
+      },
+      "age": {
+        "de": "ca. 2005",
+        "en": "c. 2005"
+      },
+      "desc": {
+        "de": "Weiß mit dunkelblauen Sternen – das Design, das jeder Fan mit großen Europapokal-Nächten verbindet.",
+        "en": "White with navy stars – the design every fan links to great European nights."
+      },
+      "history": {
+        "de": "Seit 1992 heißt der Europapokal der Landesmeister Champions League. Das Sternenmotiv wurde zum Markenzeichen des Wettbewerbs.",
+        "en": "Since 1992 the European Cup has been known as the Champions League, and its star motif became the competition’s signature look."
+      },
+      "fact": {
+        "de": "Die Hymne der Champions League basiert auf Händels „Zadok the Priest“.",
+        "en": "The Champions League anthem is based on Handel’s “Zadok the Priest”."
+      },
+      "verdict": {
+        "de": "Ein moderner Fan-Replikball – nett, aber kein Sammlerstück.",
+        "en": "A modern fan replica ball – nice, but not a collector’s piece."
+      },
+      "code": "F013",
+      "img": "assets/images/football/football_star_design_match_ball_of_europes_elite_cup.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F013.jpg",
+      "imageStatus": "photo",
+      "appearance": "a white match ball with navy star panels on a small stand",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a white match ball with navy star panels on a small stand. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "trap"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "style",
+      "legend": "",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_poster74",
+      "art": "poster",
+      "year": 1974,
+      "rarity": 3,
+      "condition": 3,
+      "estimate": 85000,
+      "actual": 205000,
+      "name": {
+        "de": "Retro-Plakat zur Fußball-WM 1974",
+        "en": "Retro Poster of the 1974 World Cup"
+      },
+      "origin": {
+        "de": "Deutschland",
+        "en": "Germany"
+      },
+      "age": {
+        "de": "Stil 1974",
+        "en": "style 1974"
+      },
+      "desc": {
+        "de": "Kräftiges Orange und Grün – reiner 70er-Jahre-Grafikstil im Goldrahmen.",
+        "en": "Bold orange and green – pure 1970s graphic design in a gold frame."
+      },
+      "history": {
+        "de": "1974 war die Bundesrepublik Gastgeber der WM. Im Münchner Finale gewann Deutschland 2:1 gegen die Niederlande um Johan Cruyff.",
+        "en": "In 1974 West Germany hosted the World Cup. In the final in Munich, Germany beat Johan Cruyff’s Netherlands 2–1."
+      },
+      "fact": {
+        "de": "1974 wurde erstmals der heutige WM-Pokal überreicht – Franz Beckenbauer stemmte ihn als Erster.",
+        "en": "1974 was the first time today’s World Cup trophy was presented – Franz Beckenbauer was the first to lift it."
+      },
+      "verdict": {
+        "de": "Ein Original-Druck aus den 70ern – schöne Rendite!",
+        "en": "An original 1970s print – a nice return!"
+      },
+      "code": "F014",
+      "img": "assets/images/football/football_retro_poster_of_the_1974_world_cup.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F014.jpg",
+      "imageStatus": "photo",
+      "appearance": "a framed retro 1974 football World Cup poster in orange and green graphic style",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a framed retro 1974 football World Cup poster in orange and green graphic style. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "style",
+      "legend": "",
+      "enabled": true,
+      "image": null,
+      "mystery": true,
+      "id": "fb_wembley66",
+      "art": "ticket",
+      "year": 1966,
+      "rarity": 4,
+      "condition": 3,
+      "estimate": 105000,
+      "actual": 230000,
+      "name": {
+        "de": "Ticket & Programmheft „Finale Wembley 1966“",
+        "en": "Ticket & Programme “Wembley Final 1966”"
+      },
+      "origin": {
+        "de": "England (London)",
+        "en": "England (London)"
+      },
+      "age": {
+        "de": "Stil 1966",
+        "en": "style 1966"
+      },
+      "desc": {
+        "de": "Vergilbtes Papier, Stehplatzkarte und Programmheft – ein Stück Fußballgeschichte zum Anfassen.",
+        "en": "Yellowed paper, a terrace ticket and a programme – football history you can hold."
+      },
+      "history": {
+        "de": "Am 30. Juli 1966 gewann England das WM-Finale in Wembley mit 4:2 nach Verlängerung gegen die Bundesrepublik Deutschland. Geoff Hursts umstrittenes drittes Tor wird bis heute diskutiert.",
+        "en": "On 30 July 1966, England beat West Germany 4–2 after extra time in the Wembley final. Geoff Hurst’s disputed third goal is still debated today."
+      },
+      "fact": {
+        "de": "In Deutschland heißt jedes umstrittene Tor seitdem „Wembley-Tor“.",
+        "en": "In Germany, every disputed goal has been called a “Wembley goal” ever since."
+      },
+      "verdict": {
+        "de": "Gut erhalten und vollständig – Sammler zahlen gern mehr.",
+        "en": "Well preserved and complete – collectors happily pay more."
+      },
+      "code": "F015",
+      "img": "assets/images/football/football_ticket_programme_wembley_final_1966.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F015.jpg",
+      "imageStatus": "photo",
+      "appearance": "a yellowed 1966 Wembley final programme and terrace ticket",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a yellowed 1966 Wembley final programme and terrace ticket. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "style",
+      "legend": "",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_boots30",
+      "art": "boots:vintage",
+      "year": 1935,
+      "rarity": 3,
+      "condition": 2,
+      "estimate": 100000,
+      "actual": 90000,
+      "name": {
+        "de": "Lederne Fußballstiefel der 1930er-Jahre",
+        "en": "1930s Leather Football Boots"
+      },
+      "origin": {
+        "de": "England",
+        "en": "England"
+      },
+      "age": {
+        "de": "ca. 1935",
+        "en": "c. 1935"
+      },
+      "desc": {
+        "de": "Knöchelhoch, mit genagelten Lederstollen – Fußball war damals echte Knochenarbeit.",
+        "en": "Ankle-high with nailed leather studs – football was hard graft back then."
+      },
+      "history": {
+        "de": "Frühe Fußballschuhe waren aus schwerem Leder und hatten oft verstärkte Kappen. Nass konnten sie mehr als doppelt so schwer werden.",
+        "en": "Early football boots were made of heavy leather, often with reinforced toecaps. When wet they could more than double in weight."
+      },
+      "fact": {
+        "de": "Erst in den 1950er-Jahren setzten sich leichtere, tiefer geschnittene Schuhe durch.",
+        "en": "Only in the 1950s did lighter, low-cut boots become common."
+      },
+      "verdict": {
+        "de": "Echt alt, aber stark beschädigt – das Leder ist brüchig.",
+        "en": "Genuinely old, but badly damaged – the leather is brittle."
+      },
+      "code": "F016",
+      "img": "assets/images/football/football_1930s_leather_football_boots.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F016.jpg",
+      "imageStatus": "photo",
+      "appearance": "a pair of 1930s ankle-high brown leather football boots with nailed studs",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a pair of 1930s ankle-high brown leather football boots with nailed studs. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "fair"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "americas",
+      "prov": "style",
+      "legend": "",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_stickers70",
+      "art": "cards",
+      "year": 1970,
+      "rarity": 3,
+      "condition": 4,
+      "estimate": 95000,
+      "actual": 230000,
+      "name": {
+        "de": "Sammelalbum „Mexico 70“ (fast vollständig)",
+        "en": "“Mexico 70” Sticker Album (nearly complete)"
+      },
+      "origin": {
+        "de": "Italien / Mexiko",
+        "en": "Italy / Mexico"
+      },
+      "age": {
+        "de": "Stil 1970",
+        "en": "style 1970"
+      },
+      "desc": {
+        "de": "Hunderte eingeklebte Sammelbilder – nur ein paar Lücken fehlen noch.",
+        "en": "Hundreds of stickers already in – only a few gaps left."
+      },
+      "history": {
+        "de": "Zur WM 1970 brachte der italienische Verlag Panini sein erstes WM-Stickeralbum heraus. Seitdem tauschen Kinder und Erwachsene auf der ganzen Welt „Hab ich – brauch ich“.",
+        "en": "For the 1970 World Cup, the Italian publisher Panini released its first World Cup sticker album. Ever since, children and adults worldwide have swapped “got, got, need”."
+      },
+      "fact": {
+        "de": "Vollständige Alben von 1970 gehören heute zu den gesuchtesten Fußball-Sammelstücken.",
+        "en": "Complete 1970 albums are now among the most sought-after football collectibles."
+      },
+      "verdict": {
+        "de": "Fast komplett und gut erhalten – ein Sammlertraum!",
+        "en": "Nearly complete and well kept – a collector’s dream!"
+      },
+      "code": "F017",
+      "img": "assets/images/football/football_mexico_70_sticker_album_nearly_complete.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F017.jpg",
+      "imageStatus": "photo",
+      "appearance": "an open 1970-style football sticker album with many player stickers",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: an open 1970-style football sticker album with many player stickers. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "style",
+      "legend": "",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_pins",
+      "art": "pins",
+      "year": 1965,
+      "rarity": 2,
+      "condition": 3,
+      "estimate": 70000,
+      "actual": 40000,
+      "name": {
+        "de": "Sammlung historischer Vereinsnadeln",
+        "en": "Collection of Historic Club Pins"
+      },
+      "origin": {
+        "de": "Europa",
+        "en": "Europe"
+      },
+      "age": {
+        "de": "1950er–1980er",
+        "en": "1950s–1980s"
+      },
+      "desc": {
+        "de": "Neun emaillierte Anstecknadeln auf Samt – Wappen, Schilde und Farben aus ganz Europa.",
+        "en": "Nine enamel pins on velvet – shields and colours from across Europe."
+      },
+      "history": {
+        "de": "Vereinsnadeln waren jahrzehntelang das wichtigste Erkennungszeichen von Fans. Auf Reisen wurden sie eifrig getauscht.",
+        "en": "For decades, club pins were the main way fans showed their colours, and they were eagerly swapped on away trips."
+      },
+      "fact": {
+        "de": "Emaille wird bei über 800 °C auf das Metall geschmolzen.",
+        "en": "Enamel is fused onto the metal at temperatures above 800 °C."
+      },
+      "verdict": {
+        "de": "Hübsch, aber häufig – auf jedem Flohmarkt zu finden.",
+        "en": "Pretty, but common – found at every flea market."
+      },
+      "code": "F018",
+      "img": "assets/images/football/football_collection_of_historic_club_pins.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F018.jpg",
+      "imageStatus": "photo",
+      "appearance": "a velvet board with nine enamel football club pin badges in shield and circle shapes",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a velvet board with nine enamel football club pin badges in shield and circle shapes. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "trap"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "style",
+      "legend": "",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_whistle",
+      "art": "whistle",
+      "year": 1930,
+      "rarity": 3,
+      "condition": 4,
+      "estimate": 70000,
+      "actual": 170000,
+      "name": {
+        "de": "Schiedsrichterpfeife der 1930er-Jahre",
+        "en": "1930s Referee Whistle"
+      },
+      "origin": {
+        "de": "England (Birmingham)",
+        "en": "England (Birmingham)"
+      },
+      "age": {
+        "de": "ca. 1930",
+        "en": "c. 1930"
+      },
+      "desc": {
+        "de": "Vernickeltes Metall mit Korkkugel und geflochtener Kordel – ihr Pfiff war auf jedem Platz zu hören.",
+        "en": "Nickel-plated metal with a cork pea and braided cord – its blast carried across any pitch."
+      },
+      "history": {
+        "de": "Bevor Pfeifen üblich wurden, gaben Schiedsrichter Zeichen mit Taschentüchern oder Fahnen. Fußballhistoriker datieren den ersten Pfiff auf die 1870er-Jahre.",
+        "en": "Before whistles became standard, referees signalled with handkerchiefs or flags. Football historians date the first whistle to the 1870s."
+      },
+      "fact": {
+        "de": "Birmingham war berühmt für seine Pfeifenhersteller – ihre Modelle werden teils bis heute gebaut.",
+        "en": "Birmingham was famous for its whistle makers – some of their designs are still made today."
+      },
+      "verdict": {
+        "de": "Funktionstüchtig und in tollem Zustand – pfeift noch wie damals!",
+        "en": "Fully working and in great shape – still blows like it used to!"
+      },
+      "code": "F019",
+      "img": "assets/images/football/football_1930s_referee_whistle.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F019.jpg",
+      "imageStatus": "photo",
+      "appearance": "a 1930s nickel-plated referee pea whistle with a braided cord",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a 1930s nickel-plated referee pea whistle with a braided cord. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "style",
+      "legend": "",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_armband",
+      "art": "armband",
+      "year": 1980,
+      "rarity": 2,
+      "condition": 3,
+      "estimate": 80000,
+      "actual": 80000,
+      "name": {
+        "de": "Historische Kapitänsbinde",
+        "en": "Historic Captain’s Armband"
+      },
+      "origin": {
+        "de": "Deutschland",
+        "en": "Germany"
+      },
+      "age": {
+        "de": "ca. 1980",
+        "en": "c. 1980"
+      },
+      "desc": {
+        "de": "Goldgelber Stoff mit großem „C“ – das Zeichen für Führung auf dem Platz.",
+        "en": "Golden fabric with a big “C” – the sign of leadership on the pitch."
+      },
+      "history": {
+        "de": "Die Kapitänsbinde macht den Spielführer für Schiedsrichter und Gegner erkennbar. Der Kapitän vertritt sein Team bei der Seitenwahl.",
+        "en": "The armband makes the captain identifiable to referees and opponents. The captain represents the team at the coin toss."
+      },
+      "fact": {
+        "de": "Kapitäne gab es schon in den ersten organisierten Spielen des 19. Jahrhunderts.",
+        "en": "Captains already existed in the first organised matches of the 19th century."
+      },
+      "verdict": {
+        "de": "Keine bekannte Herkunft – leider nur Stoff und Nostalgie.",
+        "en": "No known provenance – sadly just fabric and nostalgia."
+      },
+      "code": "F020",
+      "img": "assets/images/football/football_historic_captains_armband.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F020.jpg",
+      "imageStatus": "photo",
+      "appearance": "a golden-yellow football captain’s armband with a black “C”, on a small display stand",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a golden-yellow football captain’s armband with a black “C”, on a small display stand. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "fair"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "style",
+      "legend": "",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_medal",
+      "art": "medal",
+      "year": 1964,
+      "rarity": 4,
+      "condition": 4,
+      "estimate": 130000,
+      "actual": 290000,
+      "name": {
+        "de": "Meisterschaftsmedaille der 1960er-Jahre",
+        "en": "1960s Championship Medal"
+      },
+      "origin": {
+        "de": "Deutschland",
+        "en": "Germany"
+      },
+      "age": {
+        "de": "ca. 1964",
+        "en": "c. 1964"
+      },
+      "desc": {
+        "de": "Vergoldete Medaille am schwarz-rot-goldenen Band im Samtetui.",
+        "en": "A gilded medal on a black-red-gold ribbon in a velvet case."
+      },
+      "history": {
+        "de": "Die Bundesliga wurde 1963 gegründet und ersetzte die alten Oberligen. Erster Bundesliga-Meister wurde 1964 der 1. FC Köln.",
+        "en": "The Bundesliga was founded in 1963, replacing the old regional leagues. The first Bundesliga champions, in 1964, were 1. FC Köln."
+      },
+      "fact": {
+        "de": "Vor 1963 wurde der deutsche Meister in einer Endrunde der regionalen Meister ermittelt.",
+        "en": "Before 1963, the German champion was decided in a final round between regional champions."
+      },
+      "verdict": {
+        "de": "Echtes Gold-Finish und komplettes Etui – ein Meisterstück!",
+        "en": "Genuine gilt finish and its complete case – a champion piece!"
+      },
+      "code": "F021",
+      "img": "assets/images/football/football_1960s_championship_medal.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F021.jpg",
+      "imageStatus": "photo",
+      "appearance": "a 1960s gilded championship medal on a black-red-gold ribbon in a velvet case",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a 1960s gilded championship medal on a black-red-gold ribbon in a velvet case. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "style",
+      "legend": "",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_seat",
+      "art": "seat",
+      "year": 1972,
+      "rarity": 2,
+      "condition": 2,
+      "estimate": 75000,
+      "actual": 65000,
+      "name": {
+        "de": "Stadionsitz aus einem abgerissenen Traditionsstadion",
+        "en": "Seat from a Demolished Historic Stadium"
+      },
+      "origin": {
+        "de": "Deutschland",
+        "en": "Germany"
+      },
+      "age": {
+        "de": "1970er",
+        "en": "1970s"
+      },
+      "desc": {
+        "de": "Blauer Klappsitz mit Platznummer – hier wurden Tore bejubelt und Schiedsrichter verflucht.",
+        "en": "A blue folding seat with its number plate – goals were cheered and referees cursed from here."
+      },
+      "history": {
+        "de": "Viele Vereine verkauften beim Umbau ihrer alten Stadien Sitze an Fans. Für Anhänger sind sie ein Stück Heimat.",
+        "en": "Many clubs sold old seats to fans when their historic grounds were rebuilt – for supporters, a piece of home."
+      },
+      "fact": {
+        "de": "Viele Stadien hatten früher vor allem Stehplätze – Sitzplätze waren ein Luxus.",
+        "en": "Many stadiums used to be mostly terracing – seats were a luxury."
+      },
+      "verdict": {
+        "de": "Sentimental wertvoll, finanziell eher nicht.",
+        "en": "Sentimentally priceless – financially, not so much."
+      },
+      "code": "F022",
+      "img": "assets/images/football/football_seat_from_a_demolished_historic_stadium.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F022.jpg",
+      "imageStatus": "photo",
+      "appearance": "a blue folding stadium seat with an aluminium seat-number plate on a steel frame",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a blue folding stadium seat with an aluminium seat-number plate on a steel frame. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "fair"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "style",
+      "legend": "",
+      "enabled": true,
+      "image": null,
+      "mystery": false,
+      "id": "fb_cup1905",
+      "art": "cup",
+      "year": 1905,
+      "rarity": 4,
+      "condition": 3,
+      "estimate": 125000,
+      "actual": 265000,
+      "name": {
+        "de": "Silberner Vereinspokal von 1905",
+        "en": "Silver Club Trophy from 1905"
+      },
+      "origin": {
+        "de": "England",
+        "en": "England"
+      },
+      "age": {
+        "de": "1905",
+        "en": "1905"
+      },
+      "desc": {
+        "de": "Versilberter Henkelpokal mit eingraviertem Fußballmotiv auf Holzsockel.",
+        "en": "A silver-plated two-handled cup with an engraved football motif on a wooden base."
+      },
+      "history": {
+        "de": "Um 1900 entstanden in England unzählige lokale Pokalwettbewerbe. Vorbild war der FA Cup, der älteste Fußballwettbewerb der Welt, erstmals 1871/72 ausgespielt.",
+        "en": "Around 1900 countless local cup competitions sprang up in England, modelled on the FA Cup – the world’s oldest football competition, first played in 1871–72."
+      },
+      "fact": {
+        "de": "Viele frühe Pokale wurden von örtlichen Händlern oder Brauereien gestiftet.",
+        "en": "Many early trophies were donated by local merchants or breweries."
+      },
+      "verdict": {
+        "de": "Echte Silberschmiedearbeit mit Punzen – sehr schön!",
+        "en": "Genuine silversmith work with hallmarks – very nice!"
+      },
+      "code": "F023",
+      "img": "assets/images/football/football_silver_club_trophy_from_1905.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F023.jpg",
+      "imageStatus": "photo",
+      "appearance": "an Edwardian silver-plated two-handled football club trophy on a wooden plinth",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: an Edwardian silver-plated two-handled football club trophy on a wooden plinth. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "inspired",
+      "legend": "Paolo Maldini",
+      "id": "fb_maldini",
+      "art": "jersey:milan:MALDINI:3:frame",
+      "year": 1994,
+      "rarity": 4,
+      "condition": 4,
+      "estimate": 200000,
+      "actual": 430000,
+      "mystery": false,
+      "name": {
+        "de": "Rot-schwarzes Trikot im Mailand-Stil – „Maldini 3“",
+        "en": "Red-and-Black Milan-Style Shirt – “Maldini 3”"
+      },
+      "origin": {
+        "de": "Italien (Mailand)",
+        "en": "Italy (Milan)"
+      },
+      "age": {
+        "de": "Design ca. 1994",
+        "en": "design c. 1994"
+      },
+      "desc": {
+        "de": "Die berühmten rot-schwarzen Streifen und die Nummer 3 – gerahmt wie ein Denkmal.",
+        "en": "The famous red-and-black stripes and the number 3 – framed like a monument."
+      },
+      "history": {
+        "de": "Paolo Maldini spielte seine gesamte Profikarriere von 1985 bis 2009 beim AC Mailand und gewann fünfmal den Europapokal der Landesmeister bzw. die Champions League.",
+        "en": "Paolo Maldini spent his entire professional career, from 1985 to 2009, at AC Milan and won the European Cup / Champions League five times."
+      },
+      "fact": {
+        "de": "Milan vergibt seine Nummer 3 nicht mehr – sie ist nur für einen Maldini-Sohn reserviert.",
+        "en": "Milan retired his number 3 – it is reserved only for one of his sons."
+      },
+      "verdict": {
+        "de": "Hochwertige Sammleredition – ein starker Gewinn.",
+        "en": "A high-quality collector’s edition – a strong gain."
+      },
+      "code": "F024",
+      "img": "assets/images/football/football_red_and_black_milan_style_shirt_maldini_3.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F024.jpg",
+      "imageStatus": "photo",
+      "appearance": "a generic fan-style red-and-black striped football shirt with “MALDINI” and number 3, in a shadow-box frame",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a generic fan-style red-and-black striped football shirt with “MALDINI” and number 3, in a shadow-box frame. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "inspired",
+      "legend": "Thierry Henry",
+      "id": "fb_henry",
+      "art": "jersey:arsenal:HENRY:14:hanger",
+      "year": 2004,
+      "rarity": 3,
+      "condition": 4,
+      "estimate": 180000,
+      "actual": 210000,
+      "mystery": false,
+      "name": {
+        "de": "Rotes Trikot mit weißen Ärmeln – „Henry 14“",
+        "en": "Red Shirt with White Sleeves – “Henry 14”"
+      },
+      "origin": {
+        "de": "England (London)",
+        "en": "England (London)"
+      },
+      "age": {
+        "de": "Design ca. 2004",
+        "en": "design c. 2004"
+      },
+      "desc": {
+        "de": "Rot mit weißen Ärmeln und die Nummer 14 – ein Klassiker aus Nord-London.",
+        "en": "Red with white sleeves and the number 14 – a North London classic."
+      },
+      "history": {
+        "de": "Thierry Henry ist Rekordtorschütze des FC Arsenal. 2003/04 blieb er mit den „Invincibles“ eine ganze Ligasaison ungeschlagen; mit Frankreich gewann er die WM 1998 und die EM 2000.",
+        "en": "Thierry Henry is Arsenal’s record goalscorer. In 2003–04 he went a whole league season unbeaten with the “Invincibles”, and with France he won the 1998 World Cup and Euro 2000."
+      },
+      "fact": {
+        "de": "Vor dem Arsenal-Stadion steht seit 2011 eine Statue von ihm.",
+        "en": "Since 2011 a statue of him has stood outside Arsenal’s stadium."
+      },
+      "verdict": {
+        "de": "Ein gängiges Fan-Trikot – nett, aber kein Schatz.",
+        "en": "A common fan shirt – nice, but no treasure."
+      },
+      "code": "F025",
+      "img": "assets/images/football/football_red_shirt_with_white_sleeves_henry_14.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F025.jpg",
+      "imageStatus": "photo",
+      "appearance": "a generic fan-style red football shirt with white sleeves, “HENRY” and number 14, on a hanger",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a generic fan-style red football shirt with white sleeves, “HENRY” and number 14, on a hanger. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "fair"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "inspired",
+      "legend": "Andrés Iniesta",
+      "id": "fb_iniesta",
+      "art": "jersey:spain:INIESTA:6:frame",
+      "year": 2010,
+      "rarity": 4,
+      "condition": 5,
+      "estimate": 210000,
+      "actual": 490000,
+      "mystery": false,
+      "name": {
+        "de": "Spanien-Trikot von 2010 – „Iniesta 6“",
+        "en": "2010 Spain-Style Shirt – “Iniesta 6”"
+      },
+      "origin": {
+        "de": "Spanien",
+        "en": "Spain"
+      },
+      "age": {
+        "de": "Design 2010",
+        "en": "design 2010"
+      },
+      "desc": {
+        "de": "Rot mit goldgelben Akzenten – in Erinnerung an das Tor, das Spanien zum Weltmeister machte.",
+        "en": "Red with golden accents – in memory of the goal that made Spain world champions."
+      },
+      "history": {
+        "de": "Andrés Iniesta erzielte im WM-Finale 2010 in Johannesburg in der 116. Minute das 1:0 gegen die Niederlande. Mit Spanien gewann er außerdem die Europameisterschaften 2008 und 2012.",
+        "en": "Andrés Iniesta scored the 116th-minute winner against the Netherlands in the 2010 World Cup final in Johannesburg. He also won Euro 2008 and Euro 2012 with Spain."
+      },
+      "fact": {
+        "de": "Nach seinem Tor zeigte er ein Unterhemd mit einer Widmung für seinen verstorbenen Freund Dani Jarque.",
+        "en": "After scoring he revealed an undershirt with a tribute to his late friend Dani Jarque."
+      },
+      "verdict": {
+        "de": "Limitierte Jubiläumsedition – sehr gefragt!",
+        "en": "A limited anniversary edition – in high demand!"
+      },
+      "code": "F026",
+      "img": "assets/images/football/football_2010_spain_style_shirt_iniesta_6.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F026.jpg",
+      "imageStatus": "photo",
+      "appearance": "a generic fan-style red football shirt with golden-yellow trim, “INIESTA” and number 6, in a shadow-box frame",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a generic fan-style red football shirt with golden-yellow trim, “INIESTA” and number 6, in a shadow-box frame. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "inspired",
+      "legend": "Xavi Hernández",
+      "id": "fb_xavi",
+      "art": "photo:xavi",
+      "year": 2008,
+      "rarity": 3,
+      "condition": 4,
+      "estimate": 150000,
+      "actual": 355000,
+      "mystery": false,
+      "name": {
+        "de": "Gerahmter Fotodruck „Wien 2008“ – Xavi 8",
+        "en": "Framed Photo Print “Vienna 2008” – Xavi 8"
+      },
+      "origin": {
+        "de": "Österreich (Wien)",
+        "en": "Austria (Vienna)"
+      },
+      "age": {
+        "de": "2008 (späterer Kunstdruck)",
+        "en": "2008 (later art print)"
+      },
+      "desc": {
+        "de": "Rotes Trikot, erhobene Arme – der Beginn von Spaniens goldener Ära.",
+        "en": "Red shirt, raised arms – the start of Spain’s golden era."
+      },
+      "history": {
+        "de": "Xavi Hernández wurde bei der EM 2008 zum besten Spieler des Turniers gewählt; im Finale in Wien besiegte Spanien Deutschland mit 1:0. Mit seinem Kurzpassspiel prägte er das „Tiki-Taka“.",
+        "en": "Xavi Hernández was named player of the tournament at Euro 2008; in the final in Vienna, Spain beat Germany 1–0. His short-passing game defined “tiki-taka”."
+      },
+      "fact": {
+        "de": "Mit Xavi gewann Spanien zwischen 2008 und 2012 drei große Turniere in Folge.",
+        "en": "With Xavi, Spain won three major tournaments in a row between 2008 and 2012."
+      },
+      "verdict": {
+        "de": "Nummerierte Galerie-Edition – selten und gesucht.",
+        "en": "A numbered gallery edition – rare and sought-after."
+      },
+      "code": "F027",
+      "img": "assets/images/football/football_framed_photo_print_vienna_2008_xavi_8.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F027.jpg",
+      "imageStatus": "photo",
+      "appearance": "a framed photographic art print of a footballer in a red shirt with number 8 celebrating, year “2008” on the mount (no recognisable face)",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a framed photographic art print of a footballer in a red shirt with number 8 celebrating, year “2008” on the mount (no recognisable face). No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "inspired",
+      "legend": "Lothar Matthäus",
+      "id": "fb_matthaeus",
+      "art": "jersey:germany:MATTHÄUS:10:frame",
+      "year": 1990,
+      "rarity": 4,
+      "condition": 4,
+      "estimate": 190000,
+      "actual": 415000,
+      "mystery": true,
+      "name": {
+        "de": "Weißes Deutschland-Trikot von 1990 – „Matthäus 10“",
+        "en": "1990 Germany-Style White Shirt – “Matthäus 10”"
+      },
+      "origin": {
+        "de": "Deutschland",
+        "en": "Germany"
+      },
+      "age": {
+        "de": "Design 1990",
+        "en": "design 1990"
+      },
+      "desc": {
+        "de": "Weiß mit schwarzem Kragen – die Nummer 10 des Kapitäns von Rom 1990.",
+        "en": "White with a black collar – the number 10 of the captain of Rome 1990."
+      },
+      "history": {
+        "de": "Lothar Matthäus führte die deutsche Nationalmannschaft 1990 als Kapitän zum WM-Titel in Rom. 1991 wurde er als erster Spieler überhaupt zum FIFA-Weltfußballer gewählt.",
+        "en": "Lothar Matthäus captained West Germany to the 1990 World Cup title in Rome. In 1991 he became the first-ever FIFA World Player of the Year."
+      },
+      "fact": {
+        "de": "Matthäus spielte bei fünf Weltmeisterschaften, von 1982 bis 1998.",
+        "en": "Matthäus played at five World Cups, from 1982 to 1998."
+      },
+      "verdict": {
+        "de": "Hervorragend erhaltene Retro-Edition – ein deutscher Volltreffer!",
+        "en": "A superbly preserved retro edition – a German bullseye!"
+      },
+      "code": "F028",
+      "img": "assets/images/football/football_1990_germany_style_white_shirt_matthaus_10.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F028.jpg",
+      "imageStatus": "photo",
+      "appearance": "a generic fan-style white football shirt with black collar, “MATTHÄUS” and number 10, in a shadow-box frame",
+      "imagePrompt": "professional auction-house product photograph, object centred on a dark warm-brown backdrop, single soft golden spotlight from above, subtle reflection on a dark polished plinth, realistic materials and wear, sharp detail, 85mm lens, high resolution, no text overlays, no watermark: a generic fan-style white football shirt with black collar, “MATTHÄUS” and number 10, in a shadow-box frame. No club crests, sponsor logos or brand marks; not presented as signed or match-worn.",
+      "enabled": true,
+      "image": null,
+      "valueClass": "bargain"
+    },
+    {
+      "collection": "football",
+      "category": "football",
+      "region": "europe",
+      "prov": "fictional",
+      "legend": "",
+      "enabled": true,
+      "image": null,
+      "mystery": true,
+      "finale": true,
+      "id": "fb_legendary_underwear",
+      "art": "unknown",
+      "year": 1990,
+      "rarity": 5,
+      "condition": 1,
+      "estimate": 250000,
+      "actual": 420000,
+      "valueClass": "legendary",
+      "name": {
+        "de": "Die legendäre Unterhose von [eurem Verein]",
+        "en": "The Legendary Underwear of [your club]"
+      },
+      "categoryLabel": {
+        "de": "Legendäres Vereinsrelikt",
+        "en": "Legendary Club Relic"
+      },
+      "rarityLabel": {
+        "de": "MYTHISCH – EINZIGARTIG",
+        "en": "MYTHICAL – ONE OF ONE"
+      },
+      "conditionLabel": {
+        "de": "Historisch belüftet",
+        "en": "Historically ventilated"
+      },
+      "origin": {
+        "de": "[euer Verein]",
+        "en": "[your club]"
+      },
+      "age": {
+        "de": "Saison unbekannt (angeblich legendär)",
+        "en": "season unknown (allegedly legendary)"
+      },
+      "desc": {
+        "de": "Ein Relikt, das die Geschichte [eures Vereins] für immer verändert haben soll.",
+        "en": "A mythical relic said to have witnessed some of the greatest moments in [your club] history."
+      },
+      "history": {
+        "de": "Diese sagenumwobene Unterhose überstand angeblich unzählige Zweikämpfe, eisige Wintertrainings, dramatische Niederlagen und Siege, über die noch heute in der Kabine gesprochen wird. Die Löcher im Stoff gelten unter Experten nicht als Schäden, sondern als historische Belüftungstechnologie. Gerüchten zufolge bringt sie ihrem Besitzer unglaubliches Glück — allerdings nur, wenn niemand zu genau hinschaut. Ihr tatsächlicher Ursprung bleibt ungeklärt. Manche behaupten, sie stamme aus einer legendären Saison. Andere sagen, sie sei einfach nach dem Training liegen geblieben.",
+        "en": "According to dressing-room legend, these extraordinary underpants survived countless tackles, freezing winter training sessions, dramatic defeats, and victories still discussed to this day. Experts insist the holes are not damage, but an advanced historical ventilation system. Rumour has it that whoever owns this relic will enjoy extraordinary footballing luck — provided nobody looks too closely. Its true origins remain unknown. Some believe it dates back to a legendary season. Others suspect somebody simply forgot it after training."
+      },
+      "fact": {
+        "de": "Eines ist sicher: Ein solches Stück Vereinsgeschichte wird man nie wieder finden.",
+        "en": "One thing is certain: a piece of club history like this will never be found again."
+      },
+      "verdict": {
+        "de": "Die Gutachter bestätigen: echt alt, echt löchrig – und für jede Kabine unbezahlbar. Vom Waschen wird ausdrücklich abgeraten.",
+        "en": "The experts confirm: genuinely old, genuinely holey – and priceless for any dressing room. Washing is strongly discouraged."
+      },
+      "attributes": [
+        {
+          "k": {
+            "de": "Echtheit",
+            "en": "Authenticity"
+          },
+          "v": {
+            "de": "Von drei Generationen Zeugwarten angezweifelt",
+            "en": "Disputed by three generations of kit managers"
+          }
+        },
+        {
+          "k": {
+            "de": "Zustand",
+            "en": "Condition"
+          },
+          "v": {
+            "de": "Historisch belüftet",
+            "en": "Historically ventilated"
+          }
+        },
+        {
+          "k": {
+            "de": "Vorbesitzer",
+            "en": "Previous owner"
+          },
+          "v": {
+            "de": "Unbekannt – und niemand meldet sich freiwillig",
+            "en": "Unknown, and nobody is volunteering"
+          }
+        },
+        {
+          "k": {
+            "de": "Spezialfähigkeit",
+            "en": "Special ability"
+          },
+          "v": {
+            "de": "+99 Kabinen-Selbstvertrauen",
+            "en": "+99 dressing-room confidence"
+          }
+        },
+        {
+          "k": {
+            "de": "Reinigungsstatus",
+            "en": "Cleaning status"
+          },
+          "v": {
+            "de": "Streng geheim",
+            "en": "Classified information"
+          }
+        }
+      ],
+      "clues": {
+        "de": [
+          "Hat mehr Löcher überstanden als so manche Abwehr.",
+          "Sein ehemaliger Besitzer schweigt bis heute.",
+          "Zuletzt gesehen: in der Kabine, nach dem Training – angeblich.",
+          "Drei Generationen Zeugwarte sprechen nur flüsternd darüber."
+        ],
+        "en": [
+          "Has survived more holes than many a defence.",
+          "Its former owner remains silent to this day.",
+          "Last seen: in the dressing room, after training – allegedly.",
+          "Three generations of kit managers only speak of it in whispers."
+        ]
+      },
+      "code": "F029",
+      "img": "assets/images/photos/fb_legendary_underwear.jpg",
+      "mysteryImg": "assets/images/mystery/mystery_F029.jpg",
+      "imageStatus": "photo",
+      "appearance": "an absurdly old, faded pair of vintage football underwear with small holes, patched stitching and stretched elastic, displayed like a priceless artefact in a museum glass case on dark velvet with golden detailing",
+      "imagePrompt": "Generate one photorealistic square (1:1) premium antique-auction catalogue photograph of a fictional legendary pair of vintage football underwear associated with a local football club. The underwear should be old, faded, heavily worn, and slightly ridiculous, with several small holes, patched stitching, stretched elastic, and aged cotton fabric. Display it like a priceless historical artefact inside an elegant museum-quality glass case, mounted on dark velvet with subtle golden detailing. Use a dark warm-brown and charcoal background, dramatic museum spotlighting, realistic fabric textures, warm golden highlights, and premium professional auction-house photography. The whole object must be visible and centered. The contrast between the ridiculous underwear and the luxurious presentation should create subtle visual comedy. No people, no nudity, no body parts, no watermark, no text overlays, no signatures, no sponsor logos. Photorealistic, high detail, square 1:1."
+    }
+  ],
+  "previousValues": {
+    "note": "v3 catalogue values (before the v8 high-stakes economy) – used only to upgrade unedited saved catalogues",
+    "values": {
+      "denarii": [
+        60000,
+        95000
+      ],
+      "aureus": [
+        120000,
+        210000
+      ],
+      "scarab": [
+        45000,
+        6000
+      ],
+      "mask": [
+        250000,
+        380000
+      ],
+      "longsword": [
+        90000,
+        140000
+      ],
+      "katana": [
+        150000,
+        120000
+      ],
+      "goldwatch": [
+        35000,
+        72000
+      ],
+      "railwatch": [
+        8000,
+        4000
+      ],
+      "landscape": [
+        300000,
+        40000
+      ],
+      "portrait": [
+        80000,
+        160000
+      ],
+      "necklace": [
+        110000,
+        175000
+      ],
+      "brooch": [
+        25000,
+        48000
+      ],
+      "isfahan": [
+        70000,
+        115000
+      ],
+      "kilim": [
+        30000,
+        18000
+      ],
+      "mingvase": [
+        200000,
+        520000
+      ],
+      "qingbowl": [
+        60000,
+        5000
+      ],
+      "violin": [
+        180000,
+        240000
+      ],
+      "gramophone": [
+        12000,
+        7000
+      ],
+      "louischair": [
+        55000,
+        85000
+      ],
+      "cabinet": [
+        220000,
+        310000
+      ],
+      "portolan": [
+        140000,
+        260000
+      ],
+      "globe": [
+        95000,
+        70000
+      ],
+      "bust": [
+        160000,
+        30000
+      ],
+      "bookofhours": [
+        250000,
+        330000
+      ],
+      "fairytales": [
+        40000,
+        65000
+      ],
+      "mantelclock": [
+        50000,
+        38000
+      ],
+      "cuckoo": [
+        15000,
+        26000
+      ],
+      "amphora": [
+        130000,
+        190000
+      ],
+      "vikinghelmet": [
+        75000,
+        2000
+      ],
+      "jewelegg": [
+        350000,
+        480000
+      ],
+      "baubles": [
+        6000,
+        14000
+      ],
+      "astrolabe": [
+        140000,
+        230000
+      ],
+      "telescope": [
+        45000,
+        30000
+      ],
+      "icon": [
+        70000,
+        115000
+      ],
+      "tankard": [
+        85000,
+        140000
+      ],
+      "tanagra": [
+        60000,
+        8000
+      ],
+      "buddha": [
+        120000,
+        175000
+      ],
+      "fb_messi": [
+        220000,
+        360000
+      ],
+      "fb_cr7": [
+        180000,
+        140000
+      ],
+      "fb_maradona": [
+        250000,
+        410000
+      ],
+      "fb_pele": [
+        250000,
+        400000
+      ],
+      "fb_cruyff": [
+        140000,
+        210000
+      ],
+      "fb_beckenbauer": [
+        160000,
+        260000
+      ],
+      "fb_zidane": [
+        170000,
+        95000
+      ],
+      "fb_ronaldinho": [
+        90000,
+        150000
+      ],
+      "fb_beckham": [
+        120000,
+        60000
+      ],
+      "fb_r9": [
+        130000,
+        210000
+      ],
+      "fb_wm54": [
+        90000,
+        180000
+      ],
+      "fb_telstar": [
+        45000,
+        70000
+      ],
+      "fb_starball": [
+        30000,
+        12000
+      ],
+      "fb_poster74": [
+        15000,
+        28000
+      ],
+      "fb_wembley66": [
+        25000,
+        40000
+      ],
+      "fb_boots30": [
+        20000,
+        9000
+      ],
+      "fb_stickers70": [
+        18000,
+        35000
+      ],
+      "fb_pins": [
+        8000,
+        3000
+      ],
+      "fb_whistle": [
+        6000,
+        11000
+      ],
+      "fb_armband": [
+        12000,
+        7000
+      ],
+      "fb_medal": [
+        40000,
+        65000
+      ],
+      "fb_seat": [
+        10000,
+        4000
+      ],
+      "fb_cup1905": [
+        35000,
+        55000
+      ],
+      "fb_maldini": [
+        120000,
+        190000
+      ],
+      "fb_henry": [
+        100000,
+        70000
+      ],
+      "fb_iniesta": [
+        130000,
+        220000
+      ],
+      "fb_xavi": [
+        50000,
+        85000
+      ],
+      "fb_matthaeus": [
+        150000,
+        240000
+      ]
+    }
+  }
+}

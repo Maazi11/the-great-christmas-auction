@@ -1,0 +1,14 @@
+# rendered film clips ship with the release ZIP, not in git
+cinema/clips/*
+!cinema/clips/README.txt
+# build outputs
+*-standalone.html
+*.zip
+# local / OS files
+.env
+config/.env
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
